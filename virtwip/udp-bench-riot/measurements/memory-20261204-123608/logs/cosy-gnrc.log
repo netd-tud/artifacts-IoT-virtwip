@@ -1,0 +1,93 @@
+make: Entering directory '/home/leo/projects/virtwip/udp-bench-riot/app'
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/cmsis/ 
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/ 
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/mpaland-printf -f /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/mpaland-printf.mk
+"make" -C /home/leo/projects/virtwip/RIOT/boards
+"make" -C /home/leo/projects/virtwip/RIOT/boards/nrf52840dk
+"make" -C /home/leo/projects/virtwip/RIOT/core
+"make" -C /home/leo/projects/virtwip/RIOT/core/lib
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52
+"make" -C /home/leo/projects/virtwip/RIOT/drivers
+"make" -C /home/leo/projects/virtwip/RIOT/sys
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/init
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/nrf52xxxdk
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/netdev
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/periph_common
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/periph
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init
+"make" -C /home/leo/projects/virtwip/RIOT/sys/div
+"make" -C /home/leo/projects/virtwip/RIOT/sys/event
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/vectors
+"make" -C /home/leo/projects/virtwip/RIOT/sys/evtimer
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init/usb
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/sys/fmt
+"make" -C /home/leo/projects/virtwip/RIOT/sys/frac
+"make" -C /home/leo/projects/virtwip/RIOT/sys/iolist
+"make" -C /home/leo/projects/virtwip/RIOT/sys/isrpipe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/libc
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/sys/luid
+"make" -C /home/leo/projects/virtwip/RIOT/sys/malloc_thread_safe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/crosslayer/inet_csum
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/link_layer/eui_provider
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/link_layer/l2util
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netif
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netutils
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/icmpv6
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/ipv6/addr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netapi
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/ipv6/hdr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netif
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netreg
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/transport_layer/udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/network_layer/icmpv6
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/network_layer/ipv6
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/network_layer/ipv6/hdr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/newlib_syscalls_default
+"make" -C /home/leo/projects/virtwip/RIOT/sys/preprocessor
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/network_layer/ipv6/nib
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ps
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netif/ethernet
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netif/hdr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/random
+"make" -C /home/leo/projects/virtwip/RIOT/sys/sema_inv
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/network_layer/ndp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/pkt
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/pktbuf
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/pktbuf_static
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/sock
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/netif/init_devs
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/sock/udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/transport_layer/udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell/cmds
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/gnrc/tx_sync
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio_uart
+"make" -C /home/leo/projects/virtwip/RIOT/sys/test_utils/benchmark_udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/tsrb
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ztimer
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus/cdc/ecm
+/home/leo/projects/virtwip/RIOT/build/pkg/cosy/cosy.py -d -p arm-none-eabi- --riot-base /home/leo/projects/virtwip/RIOT \
+  /home/leo/projects/virtwip/udp-bench-riot/app nrf52840dk /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-gnrc-usb-memory/udp-bench-riot.elf /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-gnrc-usb-memory/udp-bench-riot.map
+{'sym': 'board_init', 'path': ['unspecified'], 'file': '', 'line': -1, 'addr': 1456, 'type': 't', 'size': 2, 'arcv': '', 'obj': 'board_common.o', 'alias': ['board_init']}
+{'sym': 'button_init', 'path': ['unspecified'], 'file': '', 'line': -1, 'addr': 30420, 'type': 't', 'size': 38, 'arcv': '', 'obj': 'init_buttons.o', 'alias': ['button_init']}
+{'sym': 'led_init', 'path': ['unspecified'], 'file': '', 'line': -1, 'addr': 30458, 'type': 't', 'size': 72, 'arcv': '', 'obj': 'init_leds.o', 'alias': ['led_init']}
+Warning: 3 symbols could not be matched to a path
+Your output will be incomplete!
+
+Result validation: both size outputs below should match
+Computed sums of parsed symbols:
+   text    data     bss     dec     hex
+  45868     180   21052   67100   1061c
+Output of the 'arm-none-eabi-size' command:
+   text	   data	    bss	    dec	    hex	filename
+  45964	    180	  21052	  67196	  1067c	/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-gnrc-usb-memory/udp-bench-riot.elf
+
+cp /home/leo/projects/virtwip/RIOT/build/pkg/cosy/root/symbols.json /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-gnrc-usb-memory/symbols.json
+make: Leaving directory '/home/leo/projects/virtwip/udp-bench-riot/app'

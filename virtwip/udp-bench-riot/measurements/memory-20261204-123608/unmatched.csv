@@ -1,0 +1,10 @@
+stack,section,size,path
+gnrc,.text,72,unspecified/led_init
+gnrc,.text,38,unspecified/button_init
+gnrc,.text,2,unspecified/board_init
+lwip,.text,72,unspecified/led_init
+lwip,.text,38,unspecified/button_init
+lwip,.text,2,unspecified/board_init
+virtwip,.text,72,unspecified/led_init
+virtwip,.text,38,unspecified/button_init
+virtwip,.text,2,unspecified/board_init

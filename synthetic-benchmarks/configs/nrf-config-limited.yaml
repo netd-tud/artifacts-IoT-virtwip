@@ -1,0 +1,523 @@
+benchmarks:
+- name: crc_32
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 16
+        CALL_DEPTH: 12
+    - name: native
+      env:
+        RIOT_STACK: 558
+    - name: jerryscript
+      env:
+        RIOT_STACK: 2230
+        HEAP: 11
+        STACK: 3
+        PROFILE: es.next
+    - name: lua
+      env:
+        RIOT_STACK: 2182
+        HEAP: 34642
+    - name: micropython
+      env:
+        RIOT_STACK: 2028
+        HEAP: 14980
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 16
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2231
+        STACK: 313
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2236
+        STACK: 278
+- name: huffbench
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 558
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1931
+        HEAP: 22
+        STACK: 3
+        PROFILE: es5.1
+    - name: lua
+      env:
+        RIOT_STACK: 2375
+        HEAP: 53615
+    - name: micropython
+      env:
+        RIOT_STACK: 1847
+        HEAP: 17878
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 88
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 88
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 652
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 559
+- name: matmult-int
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 558
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1825
+        HEAP: 32
+        STACK: 2
+        PROFILE: minimal
+    - name: lua
+      env:
+        RIOT_STACK: 2384
+        HEAP: 61838
+    - name: micropython
+      env:
+        RIOT_STACK: 1759
+        HEAP: 23631
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 16
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 16
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2231
+        STACK: 419
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 357
+- name: md5
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 563
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1887
+        HEAP: 16
+        STACK: 2
+        PROFILE: es5.1
+    - name: lua
+      env:
+        RIOT_STACK: 2472
+        HEAP: 51658
+    - name: micropython
+      env:
+        RIOT_STACK: 2010
+        HEAP: 12978
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 88
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 88
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 568
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 603
+- name: mont64
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 558
+    - name: jerryscript
+      env:
+        RIOT_STACK: 2213
+        HEAP: 5
+        STACK: 3
+        PROFILE: es.next
+    - name: lua
+      env:
+        RIOT_STACK: 2551
+        HEAP: 23895
+        BIGINT: 'ON'
+    - name: micropython
+      env:
+        RIOT_STACK: 2028
+        HEAP: 10536
+        BIGINT: 'ON'
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 40
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 40
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 696
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 722
+- name: nettle-sha256
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 563
+    - name: jerryscript
+      env:
+        RIOT_STACK: 3101
+        HEAP: 13
+        STACK: 3
+        PROFILE: es.next
+    - name: lua
+      env:
+        RIOT_STACK: 2261
+        HEAP: 41595
+    - name: micropython
+      env:
+        RIOT_STACK: 3533
+        HEAP: 39608
+        BIGINT: 'ON'
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 688
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 688
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2231
+        STACK: 740
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2236
+        STACK: 1153
+- name: nsichneu
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 558
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1667
+        HEAP: 37
+        STACK: 2
+        PROFILE: minimal
+    - name: lua
+      env:
+        RIOT_STACK: 2270
+        HEAP: 110394
+    - name: micropython
+      env:
+        RIOT_STACK: 1108
+        HEAP: 137667
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 72
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 72
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 441
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2284
+        STACK: 397
+- name: slre
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 972
+    - name: jerryscript
+      env:
+        RIOT_STACK: 3585
+        HEAP: 10
+        STACK: 4
+        PROFILE: es5.1
+    - name: lua
+      env:
+        RIOT_STACK: 2727
+        HEAP: 40537
+        STRING: 'ON'
+    - name: micropython
+      env:
+        RIOT_STACK: 4435
+        HEAP: 40740
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 1696
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 4087
+        STACK: 1696
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2544
+        STACK: 3595
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 2165
+- name: statemate
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 563
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1658
+        HEAP: 17
+        STACK: 2
+        PROFILE: minimal
+    - name: lua
+      env:
+        RIOT_STACK: 3211
+        HEAP: 62825
+    - name: micropython
+      env:
+        RIOT_STACK: 1821
+        HEAP: 45963
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 496
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 496
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2544
+        STACK: 753
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2284
+        STACK: 507
+- name: tarfind
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 563
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1808
+        HEAP: 14
+        STACK: 2
+        PROFILE: es.next
+    - name: lua
+      env:
+        RIOT_STACK: 2556
+        HEAP: 142291
+        STRING: 'ON'
+    - name: micropython
+      env:
+        RIOT_STACK: 1632
+        HEAP: 15705
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 32
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 32
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 577
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 366
+- name: ud
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 756
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1597
+        HEAP: 6
+        STACK: 2
+        PROFILE: es5.1
+    - name: lua
+      env:
+        RIOT_STACK: 2560
+        HEAP: 24111
+        STRING: 'ON'
+    - name: micropython
+      env:
+        RIOT_STACK: 1544
+        HEAP: 8000
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 512
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 512
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2478
+        STACK: 542
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2253
+        STACK: 480
+- name: xgboost
+  scale_factor: 4
+  iterations: 32
+  boards:
+  - board_name: nrf52840dk
+    supported_environments:
+    - name: native
+      env:
+        RIOT_STACK: 563
+    - name: jerryscript
+      env:
+        RIOT_STACK: 1957
+        HEAP: 53
+        STACK: 2
+        PROFILE: minimal
+    - name: lua
+      env:
+        RIOT_STACK: 2437
+        HEAP: 160082
+    - name: micropython
+      env:
+        RIOT_STACK: 1553
+        HEAP: 66280
+    - name: femto-container
+      env:
+        RIOT_STACK: 1385
+        STACK: 112
+        CALL_DEPTH: 12
+    - name: micro-bpf
+      env:
+        RIOT_STACK: 3885
+        STACK: 112
+        ENABLE_JIT: 0
+    - name: wamr
+      env:
+        RIOT_STACK: 2231
+        STACK: 603
+    - name: wamr
+      label: wamr-fast
+      env:
+        INTERPRETER: FAST
+        RIOT_STACK: 2284
+        STACK: 515

@@ -1,0 +1,71 @@
+make: Entering directory '/home/leo/projects/virtwip/udp-bench-riot/app'
+Building application "udp-bench-riot" for "nrf52840dk" with CPU "nrf52".
+
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/cmsis/ 
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/ 
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip/src/api -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip_api
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip/src/core -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip_core
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip/src/core/ipv4 -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip_ipv4
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip/src/core/ipv6 -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip_ipv6
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip/src/netif -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip_netif
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/lwip -f /home/leo/projects/virtwip/RIOT/Makefile.base MODULE=lwip
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/ 
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/mpaland-printf -f /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/mpaland-printf.mk
+"make" -C /home/leo/projects/virtwip/RIOT/boards
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/init
+"make" -C /home/leo/projects/virtwip/RIOT/boards/nrf52840dk
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/nrf52xxxdk
+"make" -C /home/leo/projects/virtwip/RIOT/core
+"make" -C /home/leo/projects/virtwip/RIOT/core/lib
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/periph
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/vectors
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/drivers
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/netdev
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/periph_common
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/contrib
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/contrib/netdev
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/contrib/sock
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/contrib/sock/udp
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/lwip/init_devs
+"make" -C /home/leo/projects/virtwip/RIOT/sys
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init/usb
+"make" -C /home/leo/projects/virtwip/RIOT/sys/div
+"make" -C /home/leo/projects/virtwip/RIOT/sys/event
+"make" -C /home/leo/projects/virtwip/RIOT/sys/fmt
+"make" -C /home/leo/projects/virtwip/RIOT/sys/frac
+"make" -C /home/leo/projects/virtwip/RIOT/sys/iolist
+"make" -C /home/leo/projects/virtwip/RIOT/sys/isrpipe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/libc
+"make" -C /home/leo/projects/virtwip/RIOT/sys/luid
+"make" -C /home/leo/projects/virtwip/RIOT/sys/malloc_thread_safe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/link_layer/eui_provider
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netif
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netutils
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/ipv4/addr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/ipv6/addr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/newlib_syscalls_default
+"make" -C /home/leo/projects/virtwip/RIOT/sys/preprocessor
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ps
+"make" -C /home/leo/projects/virtwip/RIOT/sys/random
+"make" -C /home/leo/projects/virtwip/RIOT/sys/sema
+"make" -C /home/leo/projects/virtwip/RIOT/sys/sema_inv
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell/cmds
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio_uart
+"make" -C /home/leo/projects/virtwip/RIOT/sys/test_utils/benchmark_udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/tsrb
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus/cdc/ecm
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ztimer
+   text	   data	    bss	    dec	    hex	filename
+  52956	    192	  22732	  75880	  12868	/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-lwip-usb-dual/udp-bench-riot.elf
+Private testing pid.codes USB VID/PID used!, do not use it outside of test environments!
+MUST NOT be used on any device redistributed, sold or manufactured, VID/PID is not unique!
+make: Leaving directory '/home/leo/projects/virtwip/udp-bench-riot/app'

@@ -1,0 +1,33 @@
+stack,board,category,section,size,section_total_size,total_size
+gnrc,nrf52840dk,Unknown (unspecified),.text,112,45868,67100
+gnrc,nrf52840dk,fill,.bss,17,21052,67100
+gnrc,nrf52840dk,fill,.data,7,180,67100
+gnrc,nrf52840dk,fill,.text,107,45868,67100
+gnrc,nrf52840dk,gnrc,.bss,9760,21052,67100
+gnrc,nrf52840dk,gnrc,.text,17555,45868,67100
+gnrc,nrf52840dk,kernel,.bss,11275,21052,67100
+gnrc,nrf52840dk,kernel,.data,173,180,67100
+gnrc,nrf52840dk,kernel,.text,28094,45868,67100
+lwip,nrf52840dk,LwIP,.bss,11228,22372,68816
+lwip,nrf52840dk,LwIP,.data,10,192,68816
+lwip,nrf52840dk,LwIP,.text,20138,46252,68816
+lwip,nrf52840dk,Unknown (unspecified),.text,112,46252,68816
+lwip,nrf52840dk,fill,.bss,21,22372,68816
+lwip,nrf52840dk,fill,.data,9,192,68816
+lwip,nrf52840dk,fill,.text,100,46252,68816
+lwip,nrf52840dk,kernel,.bss,11123,22372,68816
+lwip,nrf52840dk,kernel,.data,173,192,68816
+lwip,nrf52840dk,kernel,.text,25902,46252,68816
+virtwip,nrf52840dk,Unknown (unspecified),.text,112,163512,199088
+virtwip,nrf52840dk,Virtwip-Glue,.bss,15762,35348,199088
+virtwip,nrf52840dk,Virtwip-Glue,.data,48,228,199088
+virtwip,nrf52840dk,Virtwip-Glue,.text,7542,163512,199088
+virtwip,nrf52840dk,Virtwip-Image,.text,118862,163512,199088
+virtwip,nrf52840dk,Virtwip-Memory,.bss,8432,35348,199088
+virtwip,nrf52840dk,Virtwip-VM,.text,7526,163512,199088
+virtwip,nrf52840dk,fill,.bss,31,35348,199088
+virtwip,nrf52840dk,fill,.data,7,228,199088
+virtwip,nrf52840dk,fill,.text,76,163512,199088
+virtwip,nrf52840dk,kernel,.bss,11123,35348,199088
+virtwip,nrf52840dk,kernel,.data,173,228,199088
+virtwip,nrf52840dk,kernel,.text,29394,163512,199088

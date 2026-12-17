@@ -1,0 +1,102 @@
+#!/bin/sh
+# Run udp-bench-riot's workflow in a container (see README.md; the Makefile
+# drives it).
+#
+#   ./virtwip-docker build [--analysis]   build the image
+#   ./virtwip-docker [--hw] [--] [cmd...] run cmd (default: bash)
+#
+# Environment: VIRTWIP_IMAGE (image name, default virtwip-build),
+# VIRTWIP_DOCKER_ARGS (extra docker run options).
+#
+# The workspace (this directory, with RIOT/, femto-container/, lwip/ and
+# udp-bench-riot/) is mounted at its host path and the command runs with the host
+# user's uid, in the current directory: build outputs, logs and measurements
+# land in the host tree, and make's dependency paths stay valid on the host.
+#
+# --hw: the node and the network. Host network namespace (tap0, the node's
+# USB interface, fe80::1), /dev with access to USB (J-Link) and ttyACM
+# (console), /dev/net/tun, the host's /opt/SEGGER read-only. Without it the
+# container has no network access to the host's interfaces and no devices,
+# enough for builds.
+set -eu
+
+IMAGE=${VIRTWIP_IMAGE:-virtwip-build}
+WORKSPACE=$(cd "$(dirname "$0")" && pwd)
+BENCH_DIR=$WORKSPACE/udp-bench-riot
+
+if [ "${1:-}" = build ]; then
+    shift
+    analysis=0
+    if [ "${1:-}" = --analysis ]; then
+        analysis=1
+        shift
+    fi
+    exec docker build --build-arg WITH_ANALYSIS=$analysis -t "$IMAGE" \
+        -f "$WORKSPACE/Dockerfile" "$@" "$WORKSPACE"
+fi
+
+hw=0
+if [ "${1:-}" = --hw ]; then
+    hw=1
+    shift
+fi
+if [ "${1:-}" = -- ]; then
+    shift
+fi
+if [ $# -eq 0 ]; then
+    set -- bash
+fi
+
+case $PWD/ in
+    "$WORKSPACE"/*) workdir=$PWD ;;
+    *) workdir=$BENCH_DIR ;;
+esac
+
+tty_flags=-i
+if [ -t 0 ] && [ -t 1 ]; then
+    tty_flags=-it
+fi
+
+set -- --rm $tty_flags \
+    --user "$(id -u):$(id -g)" \
+    -v "$WORKSPACE:$WORKSPACE" -w "$workdir" \
+    -e MAKEFLAGS="${MAKEFLAGS:-}" \
+    --name "virtwip-$$" \
+    "$IMAGE" "$@"
+
+# A repository that is a git worktree (RIOT/) keeps its git data in the main
+# repository, outside the workspace: mount that too, or git describe fails
+# and the firmware's RIOT_VERSION becomes "UNKNOWN".
+for repo in "$WORKSPACE"/*/; do
+    [ -f "$repo.git" ] || continue
+    common=$(git -C "$repo" rev-parse --path-format=absolute --git-common-dir 2>/dev/null) || continue
+    case $common/ in
+        "$WORKSPACE"/*) ;;
+        *) set -- -v "$common:$common" "$@" ;;
+    esac
+done
+
+if [ $hw -eq 1 ]; then
+    # 189: USB devices (J-Link), 166: ttyACM (J-Link VCOM), 188: ttyUSB,
+    # 10:200 /dev/net/tun. /dev is mounted whole: the nodes come and go with
+    # every reset or replug.
+    set -- --network host \
+        -v /dev:/dev \
+        --device-cgroup-rule='c 189:* rmw' \
+        --device-cgroup-rule='c 166:* rmw' \
+        --device-cgroup-rule='c 188:* rmw' \
+        --device-cgroup-rule='c 10:200 rmw' \
+        "$@"
+    # the console's group (dialout), so the host user may open it
+    tty_gid=$(stat -c %g /dev/ttyACM0 2>/dev/null || getent group dialout | cut -d: -f3)
+    if [ -n "$tty_gid" ]; then
+        set -- --group-add "$tty_gid" "$@"
+    fi
+    if [ -d /opt/SEGGER ]; then
+        set -- -v /opt/SEGGER:/opt/SEGGER:ro "$@"
+    fi
+fi
+
+# extra docker run options, word-split, e.g. VIRTWIP_DOCKER_ARGS="-v /data:/data"
+# shellcheck disable=SC2086
+exec docker run ${VIRTWIP_DOCKER_ARGS:-} "$@"

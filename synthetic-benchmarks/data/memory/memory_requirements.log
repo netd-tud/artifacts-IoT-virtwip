@@ -1,0 +1,815 @@
+Generating execution strategies for crc_32 on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for huffbench on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for matmult-int on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for md5 on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for mont64 on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for nettle-sha256 on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for nsichneu on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for slre on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for statemate on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for tarfind on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for ud on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Generating execution strategies for xgboost on a nrf52840dk measuring the limits for HEAP, STACK, and RIOT_STACK with LOG_MEMORY.
+Projected runtime: 5:29:40 (430 flashes, estimated)
+Flashing crc_32 for femto-container (LOG_MEMORY) - done - runs
+crc_32 for femto-container measured: {'STACK': 8, 'RIOT_STACK': 1259}
+Flashing crc_32 for femto-container (check {'STACK': 16, 'RIOT_STACK': 1385}) - done - runs
+=== crc_32 for femto-container STACK=8 ===
+=== crc_32 for femto-container RIOT_STACK=1259 ===
+Flashing crc_32 for native (LOG_MEMORY) - done - runs
+crc_32 for native measured: {'RIOT_STACK': 507}
+Flashing crc_32 for native (check {'RIOT_STACK': 558}) - done - runs
+=== crc_32 for native RIOT_STACK=507 ===
+Flashing crc_32 for jerryscript (LOG_MEMORY) - done - runs
+crc_32 for jerryscript measured: {'STACK': 2, 'HEAP': 9, 'RIOT_STACK': 2027}
+Flashing crc_32 for jerryscript (HEAP=13) - done - runs
+Flashing crc_32 for jerryscript (HEAP=10) - done - runs
+Flashing crc_32 for jerryscript (HEAP=9) - done - fails
+crc_32 for jerryscript HEAP: measured 9, runs with 10 (1.11x)
+Flashing crc_32 for jerryscript (check {'STACK': 3, 'HEAP': 11, 'RIOT_STACK': 2230}) - done - runs
+=== crc_32 for jerryscript STACK=2 ===
+=== crc_32 for jerryscript HEAP=10 ===
+=== crc_32 for jerryscript RIOT_STACK=2027 ===
+Flashing crc_32 for lua (LOG_MEMORY) - done - runs
+crc_32 for lua measured: {'HEAP': 25957, 'RIOT_STACK': 1983}
+Flashing crc_32 for lua (HEAP=35042) - done - runs
+Flashing crc_32 for lua (HEAP=30499) - done - fails
+Flashing crc_32 for lua (HEAP=32770) - done - runs
+Flashing crc_32 for lua (HEAP=31634) - done - runs
+Flashing crc_32 for lua (HEAP=31066) - done - fails
+Flashing crc_32 for lua (HEAP=31350) - done - fails
+Flashing crc_32 for lua (HEAP=31492) - done - runs
+Flashing crc_32 for lua (HEAP=31421) - done - fails
+crc_32 for lua HEAP: measured 25957, runs with 31492 (1.21x)
+Flashing crc_32 for lua (check {'HEAP': 34642, 'RIOT_STACK': 2182}) - done - runs
+=== crc_32 for lua HEAP=31492 ===
+=== crc_32 for lua RIOT_STACK=1983 ===
+Flashing crc_32 for micropython (LOG_MEMORY) - done - runs
+crc_32 for micropython measured: {'HEAP': 11590, 'RIOT_STACK': 1843}
+Flashing crc_32 for micropython (HEAP=15647) - done - runs
+Flashing crc_32 for micropython (HEAP=13618) - done - runs
+Flashing crc_32 for micropython (HEAP=12603) - done - fails
+Flashing crc_32 for micropython (HEAP=13110) - done - fails
+Flashing crc_32 for micropython (HEAP=13364) - done - fails
+Flashing crc_32 for micropython (HEAP=13491) - done - fails
+Flashing crc_32 for micropython (HEAP=13554) - done - fails
+crc_32 for micropython HEAP: measured 11590, runs with 13618 (1.17x)
+Flashing crc_32 for micropython (check {'HEAP': 14980, 'RIOT_STACK': 2028}) - done - runs
+=== crc_32 for micropython HEAP=13618 ===
+=== crc_32 for micropython RIOT_STACK=1843 ===
+Flashing crc_32 for micro-bpf (LOG_MEMORY) - done - runs
+crc_32 for micro-bpf measured: {'RIOT_STACK': 3516}
+Flashing crc_32 for micro-bpf (check {'RIOT_STACK': 3868}) - done - runs
+=== crc_32 for micro-bpf RIOT_STACK=3516 ===
+Flashing crc_32 for wamr (LOG_MEMORY) - done - runs
+crc_32 for wamr measured: {'STACK': 284, 'RIOT_STACK': 2028}
+Flashing crc_32 for wamr (check {'STACK': 313, 'RIOT_STACK': 2231}) - done - runs
+=== crc_32 for wamr STACK=284 ===
+=== crc_32 for wamr RIOT_STACK=2028 ===
+Flashing crc_32 for wamr-fast (LOG_MEMORY) - done - runs
+crc_32 for wamr-fast measured: {'STACK': 252, 'RIOT_STACK': 2032}
+Flashing crc_32 for wamr-fast (check {'STACK': 278, 'RIOT_STACK': 2236}) - done - runs
+=== crc_32 for wamr-fast STACK=252 ===
+=== crc_32 for wamr-fast RIOT_STACK=2032 ===
+Flashing huffbench for native (LOG_MEMORY) - done - runs
+huffbench for native measured: {'RIOT_STACK': 507}
+Flashing huffbench for native (check {'RIOT_STACK': 558}) - done - runs
+=== huffbench for native RIOT_STACK=507 ===
+Flashing huffbench for jerryscript (LOG_MEMORY) - done - runs
+huffbench for jerryscript measured: {'STACK': 2, 'HEAP': 19, 'RIOT_STACK': 1931}
+Flashing huffbench for jerryscript (HEAP=26) - done - runs
+Flashing huffbench for jerryscript (HEAP=22) - done - runs
+Flashing huffbench for jerryscript (HEAP=20) - done - fails
+Flashing huffbench for jerryscript (HEAP=21) - done - runs
+huffbench for jerryscript HEAP: measured 19, runs with 21 (1.11x)
+Flashing huffbench for jerryscript (check {'STACK': 3, 'HEAP': 24, 'RIOT_STACK': 2125}) - done - runs
+=== huffbench for jerryscript STACK=2 ===
+=== huffbench for jerryscript HEAP=21 ===
+=== huffbench for jerryscript RIOT_STACK=1931 ===
+Flashing huffbench for lua (LOG_MEMORY) - done - runs
+huffbench for lua measured: {'HEAP': 41817, 'RIOT_STACK': 2159}
+Flashing huffbench for lua (HEAP=56453) - done - runs
+Flashing huffbench for lua (HEAP=49134) - done - fails
+Flashing huffbench for lua (HEAP=52793) - done - runs
+Flashing huffbench for lua (HEAP=50963) - done - fails
+Flashing huffbench for lua (HEAP=51878) - done - runs
+Flashing huffbench for lua (HEAP=51420) - done - fails
+Flashing huffbench for lua (HEAP=51649) - done - fails
+Flashing huffbench for lua (HEAP=51763) - done - runs
+Flashing huffbench for lua (HEAP=51706) - done - fails
+huffbench for lua HEAP: measured 41817, runs with 51763 (1.24x)
+Flashing huffbench for lua (check {'HEAP': 56940, 'RIOT_STACK': 2375}) - done - runs
+=== huffbench for lua HEAP=51763 ===
+=== huffbench for lua RIOT_STACK=2159 ===
+Flashing huffbench for micropython (LOG_MEMORY) - done - runs
+huffbench for micropython measured: {'HEAP': 13475, 'RIOT_STACK': 1663}
+Flashing huffbench for micropython (HEAP=18192) - done - runs
+Flashing huffbench for micropython (HEAP=15833) - done - fails
+Flashing huffbench for micropython (HEAP=17012) - done - runs
+Flashing huffbench for micropython (HEAP=16422) - done - fails
+Flashing huffbench for micropython (HEAP=16717) - done - fails
+Flashing huffbench for micropython (HEAP=16864) - done - fails
+Flashing huffbench for micropython (HEAP=16938) - done - fails
+huffbench for micropython HEAP: measured 13475, runs with 17012 (1.26x)
+Flashing huffbench for micropython (check {'HEAP': 18714, 'RIOT_STACK': 1830}) - done - runs
+=== huffbench for micropython HEAP=17012 ===
+=== huffbench for micropython RIOT_STACK=1663 ===
+Flashing huffbench for femto-container (LOG_MEMORY) - done - runs
+huffbench for femto-container measured: {'STACK': 80, 'RIOT_STACK': 1259}
+Flashing huffbench for femto-container (check {'STACK': 88, 'RIOT_STACK': 1385}) - done - runs
+=== huffbench for femto-container STACK=80 ===
+=== huffbench for femto-container RIOT_STACK=1259 ===
+Flashing huffbench for micro-bpf (LOG_MEMORY) - done - fails
+=== huffbench for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;916;Error in thread KernelPID(1) (main):
+	panicked at /artifacts/external/vm/src/interpreter_generic.rs:34:67:
+	called `Result::unwrap()` on an `Err` value: Error { kind: Other, error: "Could not find a function with name main" }
+Flashing huffbench for wamr (LOG_MEMORY) - done - runs
+huffbench for wamr measured: {'STACK': 592, 'RIOT_STACK': 2296}
+Flashing huffbench for wamr (check {'STACK': 652, 'RIOT_STACK': 2526}) - done - runs
+=== huffbench for wamr STACK=592 ===
+=== huffbench for wamr RIOT_STACK=2296 ===
+Flashing huffbench for wamr-fast (LOG_MEMORY) - done - runs
+huffbench for wamr-fast measured: {'STACK': 452, 'RIOT_STACK': 2272}
+Flashing huffbench for wamr-fast (check {'STACK': 498, 'RIOT_STACK': 2500}) - done - runs
+=== huffbench for wamr-fast STACK=452 ===
+=== huffbench for wamr-fast RIOT_STACK=2272 ===
+Flashing matmult-int for native (LOG_MEMORY) - done - runs
+matmult-int for native measured: {'RIOT_STACK': 507}
+Flashing matmult-int for native (check {'RIOT_STACK': 558}) - done - runs
+=== matmult-int for native RIOT_STACK=507 ===
+Flashing matmult-int for jerryscript (LOG_MEMORY) - done - runs
+matmult-int for jerryscript measured: {'STACK': 1, 'HEAP': 29, 'RIOT_STACK': 1659}
+Flashing matmult-int for jerryscript (HEAP=40) - done - runs
+Flashing matmult-int for jerryscript (HEAP=34) - done - runs
+Flashing matmult-int for jerryscript (HEAP=31) - done - runs
+Flashing matmult-int for jerryscript (HEAP=29) - done - runs
+matmult-int for jerryscript HEAP: measured 29, runs with 29 (1.00x)
+Flashing matmult-int for jerryscript (check {'STACK': 2, 'HEAP': 32, 'RIOT_STACK': 1825}) - done - runs
+=== matmult-int for jerryscript STACK=1 ===
+=== matmult-int for jerryscript HEAP=29 ===
+=== matmult-int for jerryscript RIOT_STACK=1659 ===
+Flashing matmult-int for lua (LOG_MEMORY) - done - runs
+matmult-int for lua measured: {'HEAP': 50310, 'RIOT_STACK': 2167}
+Flashing matmult-int for lua (HEAP=67919) - done - runs
+Flashing matmult-int for lua (HEAP=59114) - done - runs
+Flashing matmult-int for lua (HEAP=54711) - done - fails
+Flashing matmult-int for lua (HEAP=56912) - done - runs
+Flashing matmult-int for lua (HEAP=55811) - done - fails
+Flashing matmult-int for lua (HEAP=56361) - done - runs
+Flashing matmult-int for lua (HEAP=56086) - done - runs
+Flashing matmult-int for lua (HEAP=55948) - done - fails
+Flashing matmult-int for lua (HEAP=56017) - done - fails
+matmult-int for lua HEAP: measured 50310, runs with 56086 (1.11x)
+Flashing matmult-int for lua (check {'HEAP': 61695, 'RIOT_STACK': 2384}) - done - runs
+=== matmult-int for lua HEAP=56086 ===
+=== matmult-int for lua RIOT_STACK=2167 ===
+Flashing matmult-int for micropython (LOG_MEMORY) - done - runs
+matmult-int for micropython measured: {'HEAP': 17051, 'RIOT_STACK': 1599}
+Flashing matmult-int for micropython (HEAP=23019) - done - runs
+Flashing matmult-int for micropython (HEAP=20034) - done - fails
+Flashing matmult-int for micropython (HEAP=21526) - done - runs
+Flashing matmult-int for micropython (HEAP=20780) - done - fails
+Flashing matmult-int for micropython (HEAP=21153) - done - fails
+Flashing matmult-int for micropython (HEAP=21339) - done - fails
+Flashing matmult-int for micropython (HEAP=21432) - done - runs
+matmult-int for micropython HEAP: measured 17051, runs with 21432 (1.26x)
+Flashing matmult-int for micropython (check {'HEAP': 23576, 'RIOT_STACK': 1759}) - done - runs
+=== matmult-int for micropython HEAP=21432 ===
+=== matmult-int for micropython RIOT_STACK=1599 ===
+Flashing matmult-int for femto-container (LOG_MEMORY) - done - runs
+matmult-int for femto-container measured: {'STACK': 8, 'RIOT_STACK': 1259}
+Flashing matmult-int for femto-container (check {'STACK': 16, 'RIOT_STACK': 1385}) - done - runs
+=== matmult-int for femto-container STACK=8 ===
+=== matmult-int for femto-container RIOT_STACK=1259 ===
+Flashing matmult-int for micro-bpf (LOG_MEMORY) - done - runs
+matmult-int for micro-bpf measured: {'RIOT_STACK': 3516}
+Flashing matmult-int for micro-bpf (check {'RIOT_STACK': 3868}) - done - runs
+=== matmult-int for micro-bpf RIOT_STACK=3516 ===
+Flashing matmult-int for wamr (LOG_MEMORY) - done - runs
+matmult-int for wamr measured: {'STACK': 388, 'RIOT_STACK': 2296}
+Flashing matmult-int for wamr (check {'STACK': 427, 'RIOT_STACK': 2526}) - done - runs
+=== matmult-int for wamr STACK=388 ===
+=== matmult-int for wamr RIOT_STACK=2296 ===
+Flashing matmult-int for wamr-fast (LOG_MEMORY) - done - runs
+matmult-int for wamr-fast measured: {'STACK': 316, 'RIOT_STACK': 2272}
+Flashing matmult-int for wamr-fast (check {'STACK': 348, 'RIOT_STACK': 2500}) - done - runs
+=== matmult-int for wamr-fast STACK=316 ===
+=== matmult-int for wamr-fast RIOT_STACK=2272 ===
+Flashing md5 for native (LOG_MEMORY) - done - runs
+md5 for native measured: {'RIOT_STACK': 511}
+Flashing md5 for native (check {'RIOT_STACK': 563}) - done - runs
+=== md5 for native RIOT_STACK=511 ===
+Flashing md5 for jerryscript (LOG_MEMORY) - done - runs
+md5 for jerryscript measured: {'STACK': 1, 'HEAP': 13, 'RIOT_STACK': 1723}
+Flashing md5 for jerryscript (HEAP=18) - done - runs
+Flashing md5 for jerryscript (HEAP=15) - done - runs
+Flashing md5 for jerryscript (HEAP=13) - done - fails
+Flashing md5 for jerryscript (HEAP=14) - done - runs
+md5 for jerryscript HEAP: measured 13, runs with 14 (1.08x)
+Flashing md5 for jerryscript (check {'STACK': 2, 'HEAP': 16, 'RIOT_STACK': 1896}) - done - runs
+=== md5 for jerryscript STACK=1 ===
+=== md5 for jerryscript HEAP=14 ===
+=== md5 for jerryscript RIOT_STACK=1723 ===
+Flashing md5 for lua (LOG_MEMORY) - done - runs
+md5 for lua measured: {'HEAP': 37176, 'RIOT_STACK': 2247}
+Flashing md5 for lua (HEAP=50188) - done - runs
+Flashing md5 for lua (HEAP=43681) - done - fails
+Flashing md5 for lua (HEAP=46934) - done - fails
+Flashing md5 for lua (HEAP=48561) - done - runs
+Flashing md5 for lua (HEAP=47747) - done - fails
+Flashing md5 for lua (HEAP=48154) - done - fails
+Flashing md5 for lua (HEAP=48357) - done - runs
+Flashing md5 for lua (HEAP=48255) - done - runs
+Flashing md5 for lua (HEAP=48204) - done - runs
+md5 for lua HEAP: measured 37176, runs with 48204 (1.30x)
+Flashing md5 for lua (check {'HEAP': 53025, 'RIOT_STACK': 2472}) - done - runs
+=== md5 for lua HEAP=48204 ===
+=== md5 for lua RIOT_STACK=2247 ===
+Flashing md5 for micropython (LOG_MEMORY) - done - runs
+md5 for micropython measured: {'HEAP': 10224, 'RIOT_STACK': 1827}
+Flashing md5 for micropython (HEAP=13803) - done - runs
+Flashing md5 for micropython (HEAP=12013) - done - runs
+Flashing md5 for micropython (HEAP=11118) - done - fails
+Flashing md5 for micropython (HEAP=11565) - done - fails
+Flashing md5 for micropython (HEAP=11789) - done - runs
+Flashing md5 for micropython (HEAP=11677) - done - runs
+Flashing md5 for micropython (HEAP=11621) - done - fails
+md5 for micropython HEAP: measured 10224, runs with 11677 (1.14x)
+Flashing md5 for micropython (check {'HEAP': 12845, 'RIOT_STACK': 2010}) - done - runs
+=== md5 for micropython HEAP=11677 ===
+=== md5 for micropython RIOT_STACK=1827 ===
+Flashing md5 for femto-container (LOG_MEMORY) - done - runs
+md5 for femto-container measured: {'STACK': 80, 'RIOT_STACK': 1259}
+Flashing md5 for femto-container (check {'STACK': 88, 'RIOT_STACK': 1385}) - done - runs
+=== md5 for femto-container STACK=80 ===
+=== md5 for femto-container RIOT_STACK=1259 ===
+Flashing md5 for micro-bpf (LOG_MEMORY) - done - fails
+=== md5 for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;266;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Could not find a function at offset 288" }
+Flashing md5 for wamr (LOG_MEMORY) - done - runs
+md5 for wamr measured: {'STACK': 516, 'RIOT_STACK': 2296}
+Flashing md5 for wamr (check {'STACK': 568, 'RIOT_STACK': 2526}) - done - runs
+=== md5 for wamr STACK=516 ===
+=== md5 for wamr RIOT_STACK=2296 ===
+Flashing md5 for wamr-fast (LOG_MEMORY) - done - runs
+md5 for wamr-fast measured: {'STACK': 516, 'RIOT_STACK': 2272}
+Flashing md5 for wamr-fast (check {'STACK': 568, 'RIOT_STACK': 2500}) - done - runs
+=== md5 for wamr-fast STACK=516 ===
+=== md5 for wamr-fast RIOT_STACK=2272 ===
+Flashing mont64 for native (LOG_MEMORY) - done - runs
+mont64 for native measured: {'RIOT_STACK': 507}
+Flashing mont64 for native (check {'RIOT_STACK': 558}) - done - runs
+=== mont64 for native RIOT_STACK=507 ===
+Flashing mont64 for jerryscript (LOG_MEMORY) - done - runs
+mont64 for jerryscript measured: {'STACK': 2, 'HEAP': 4, 'RIOT_STACK': 1963}
+Flashing mont64 for jerryscript (HEAP=6) - done - runs
+Flashing mont64 for jerryscript (HEAP=4) - done - runs
+mont64 for jerryscript HEAP: measured 4, runs with 4 (1.00x)
+Flashing mont64 for jerryscript (check {'STACK': 3, 'HEAP': 5, 'RIOT_STACK': 2160}) - done - runs
+=== mont64 for jerryscript STACK=2 ===
+=== mont64 for jerryscript HEAP=4 ===
+=== mont64 for jerryscript RIOT_STACK=1963 ===
+Flashing mont64 for lua (LOG_MEMORY) - done - runs
+mont64 for lua measured: {'HEAP': 16989, 'RIOT_STACK': 2247}
+Flashing mont64 for lua (HEAP=22936) - done - runs
+Flashing mont64 for lua (HEAP=19962) - done - fails
+Flashing mont64 for lua (HEAP=21449) - done - fails
+Flashing mont64 for lua (HEAP=22192) - done - runs
+Flashing mont64 for lua (HEAP=21820) - done - fails
+Flashing mont64 for lua (HEAP=22006) - done - fails
+Flashing mont64 for lua (HEAP=22099) - done - runs
+mont64 for lua HEAP: measured 16989, runs with 22099 (1.30x)
+Flashing mont64 for lua (check {'HEAP': 24309, 'RIOT_STACK': 2472}) - done - runs
+=== mont64 for lua HEAP=22099 ===
+=== mont64 for lua RIOT_STACK=2247 ===
+Flashing mont64 for micropython (LOG_MEMORY) - done - runs
+mont64 for micropython measured: {'HEAP': 9607, 'RIOT_STACK': 1939}
+Flashing mont64 for micropython (HEAP=12970) - done - runs
+Flashing mont64 for micropython (HEAP=11288) - done - runs
+Flashing mont64 for micropython (HEAP=10447) - done - runs
+Flashing mont64 for micropython (HEAP=10026) - done - fails
+Flashing mont64 for micropython (HEAP=10236) - done - fails
+Flashing mont64 for micropython (HEAP=10341) - done - runs
+Flashing mont64 for micropython (HEAP=10288) - done - fails
+mont64 for micropython HEAP: measured 9607, runs with 10341 (1.08x)
+Flashing mont64 for micropython (check {'HEAP': 11376, 'RIOT_STACK': 2133}) - done - runs
+=== mont64 for micropython HEAP=10341 ===
+=== mont64 for micropython RIOT_STACK=1939 ===
+Flashing mont64 for femto-container (LOG_MEMORY) - done - runs
+mont64 for femto-container measured: {'STACK': 32, 'RIOT_STACK': 1259}
+Flashing mont64 for femto-container (check {'STACK': 40, 'RIOT_STACK': 1385}) - done - runs
+=== mont64 for femto-container STACK=32 ===
+=== mont64 for femto-container RIOT_STACK=1259 ===
+Flashing mont64 for micro-bpf (LOG_MEMORY) - done - fails
+=== mont64 for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;473;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Error: memory access violation at address 0x200015d8" }
+Flashing mont64 for wamr (LOG_MEMORY) - done - runs
+mont64 for wamr measured: {'STACK': 632, 'RIOT_STACK': 2252}
+Flashing mont64 for wamr (check {'STACK': 696, 'RIOT_STACK': 2478}) - done - runs
+=== mont64 for wamr STACK=632 ===
+=== mont64 for wamr RIOT_STACK=2252 ===
+Flashing mont64 for wamr-fast (LOG_MEMORY) - done - runs
+mont64 for wamr-fast measured: {'STACK': 656, 'RIOT_STACK': 2048}
+Flashing mont64 for wamr-fast (check {'STACK': 722, 'RIOT_STACK': 2253}) - done - runs
+=== mont64 for wamr-fast STACK=656 ===
+=== mont64 for wamr-fast RIOT_STACK=2048 ===
+Flashing nettle-sha256 for native (LOG_MEMORY) - done - runs
+nettle-sha256 for native measured: {'RIOT_STACK': 511}
+Flashing nettle-sha256 for native (check {'RIOT_STACK': 563}) - done - runs
+=== nettle-sha256 for native RIOT_STACK=511 ===
+Flashing nettle-sha256 for jerryscript (LOG_MEMORY) - done - runs
+nettle-sha256 for jerryscript measured: {'STACK': 2, 'HEAP': 9, 'RIOT_STACK': 2627}
+Flashing nettle-sha256 for jerryscript (HEAP=13) - done - runs
+Flashing nettle-sha256 for jerryscript (HEAP=10) - done - runs
+Flashing nettle-sha256 for jerryscript (HEAP=9) - done - runs
+nettle-sha256 for jerryscript HEAP: measured 9, runs with 9 (1.00x)
+Flashing nettle-sha256 for jerryscript (check {'STACK': 3, 'HEAP': 10, 'RIOT_STACK': 2890}) - done - runs
+=== nettle-sha256 for jerryscript STACK=2 ===
+=== nettle-sha256 for jerryscript HEAP=9 ===
+=== nettle-sha256 for jerryscript RIOT_STACK=2627 ===
+Flashing nettle-sha256 for lua (LOG_MEMORY) - done - runs
+nettle-sha256 for lua measured: {'HEAP': 24275, 'RIOT_STACK': 2367}
+Flashing nettle-sha256 for lua (HEAP=32772) - done - runs
+Flashing nettle-sha256 for lua (HEAP=28523) - done - fails
+Flashing nettle-sha256 for lua (HEAP=30647) - done - runs
+Flashing nettle-sha256 for lua (HEAP=29585) - done - fails
+Flashing nettle-sha256 for lua (HEAP=30116) - done - runs
+Flashing nettle-sha256 for lua (HEAP=29850) - done - fails
+Flashing nettle-sha256 for lua (HEAP=29983) - done - runs
+Flashing nettle-sha256 for lua (HEAP=29916) - done - fails
+nettle-sha256 for lua HEAP: measured 24275, runs with 29983 (1.24x)
+Flashing nettle-sha256 for lua (check {'HEAP': 32982, 'RIOT_STACK': 2604}) - done - runs
+=== nettle-sha256 for lua HEAP=29983 ===
+=== nettle-sha256 for lua RIOT_STACK=2367 ===
+Flashing nettle-sha256 for micropython (LOG_MEMORY) - done - runs
+nettle-sha256 for micropython measured: {'HEAP': 29079, 'RIOT_STACK': 3211}
+Flashing nettle-sha256 for micropython (HEAP=39257) - done - runs
+Flashing nettle-sha256 for micropython (HEAP=34167) - done - runs
+Flashing nettle-sha256 for micropython (HEAP=31622) - done - runs
+Flashing nettle-sha256 for micropython (HEAP=30350) - done - runs
+Flashing nettle-sha256 for micropython (HEAP=29714) - done - fails
+Flashing nettle-sha256 for micropython (HEAP=30032) - done - fails
+Flashing nettle-sha256 for micropython (HEAP=30191) - done - runs
+Flashing nettle-sha256 for micropython (HEAP=30111) - done - runs
+nettle-sha256 for micropython HEAP: measured 29079, runs with 30111 (1.04x)
+Flashing nettle-sha256 for micropython (check {'HEAP': 33123, 'RIOT_STACK': 3533}) - done - runs
+=== nettle-sha256 for micropython HEAP=30111 ===
+=== nettle-sha256 for micropython RIOT_STACK=3211 ===
+Flashing nettle-sha256 for femto-container (LOG_MEMORY) - done - runs
+nettle-sha256 for femto-container measured: {'STACK': 624, 'RIOT_STACK': 1259}
+Flashing nettle-sha256 for femto-container (check {'STACK': 688, 'RIOT_STACK': 1385}) - done - runs
+=== nettle-sha256 for femto-container STACK=624 ===
+=== nettle-sha256 for femto-container RIOT_STACK=1259 ===
+Flashing nettle-sha256 for micro-bpf (LOG_MEMORY) - done - fails
+=== nettle-sha256 for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;3153;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Error: memory access violation at address 0x200016c8" }
+Flashing nettle-sha256 for wamr (LOG_MEMORY) - done - runs
+nettle-sha256 for wamr measured: {'STACK': 676, 'RIOT_STACK': 2296}
+Flashing nettle-sha256 for wamr (check {'STACK': 744, 'RIOT_STACK': 2526}) - done - runs
+=== nettle-sha256 for wamr STACK=676 ===
+=== nettle-sha256 for wamr RIOT_STACK=2296 ===
+Flashing nettle-sha256 for wamr-fast (LOG_MEMORY) - done - runs
+nettle-sha256 for wamr-fast measured: {'STACK': 1040, 'RIOT_STACK': 2272}
+Flashing nettle-sha256 for wamr-fast (check {'STACK': 1144, 'RIOT_STACK': 2500}) - done - runs
+=== nettle-sha256 for wamr-fast STACK=1040 ===
+=== nettle-sha256 for wamr-fast RIOT_STACK=2272 ===
+Flashing nsichneu for native (LOG_MEMORY) - done - runs
+nsichneu for native measured: {'RIOT_STACK': 507}
+Flashing nsichneu for native (check {'RIOT_STACK': 558}) - done - runs
+=== nsichneu for native RIOT_STACK=507 ===
+Flashing nsichneu for jerryscript (LOG_MEMORY) - done - runs
+nsichneu for jerryscript measured: {'STACK': 1, 'HEAP': 34, 'RIOT_STACK': 1515}
+Flashing nsichneu for jerryscript (HEAP=46) - done - runs
+Flashing nsichneu for jerryscript (HEAP=39) - done - runs
+Flashing nsichneu for jerryscript (HEAP=36) - done - runs
+Flashing nsichneu for jerryscript (HEAP=34) - done - runs
+nsichneu for jerryscript HEAP: measured 34, runs with 34 (1.00x)
+Flashing nsichneu for jerryscript (check {'STACK': 2, 'HEAP': 38, 'RIOT_STACK': 1667}) - done - runs
+=== nsichneu for jerryscript STACK=1 ===
+=== nsichneu for jerryscript HEAP=34 ===
+=== nsichneu for jerryscript RIOT_STACK=1515 ===
+Flashing nsichneu for lua (LOG_MEMORY) - done - runs
+nsichneu for lua measured: {'HEAP': 72721, 'RIOT_STACK': 2063}
+Flashing nsichneu for lua (HEAP=98174) - done - fails
+nsichneu for lua: HEAP=98174 (1.35x measured) fails, widening up to the configured 131072
+Flashing nsichneu for lua (HEAP=131072) - done - runs
+Flashing nsichneu for lua (HEAP=114623) - done - runs
+Flashing nsichneu for lua (HEAP=106398) - done - runs
+Flashing nsichneu for lua (HEAP=102286) - done - runs
+Flashing nsichneu for lua (HEAP=100230) - done - fails
+Flashing nsichneu for lua (HEAP=101258) - done - runs
+Flashing nsichneu for lua (HEAP=100744) - done - runs
+Flashing nsichneu for lua (HEAP=100487) - done - runs
+Flashing nsichneu for lua (HEAP=100358) - done - runs
+Flashing nsichneu for lua (HEAP=100294) - done - fails
+nsichneu for lua HEAP: measured 72721, runs with 100358 (1.38x)
+Flashing nsichneu for lua (check {'HEAP': 110394, 'RIOT_STACK': 2270}) - done - runs
+=== nsichneu for lua HEAP=100358 ===
+=== nsichneu for lua RIOT_STACK=2063 ===
+Flashing nsichneu for micropython (LOG_MEMORY) - done - runs
+nsichneu for micropython measured: {'HEAP': 24658, 'RIOT_STACK': 1007}
+Flashing nsichneu for micropython (HEAP=33289) - done - fails
+nsichneu for micropython: HEAP=33289 (1.35x measured) fails, widening up to the configured 131072
+Flashing nsichneu for micropython (HEAP=131072) - done - runs
+Flashing nsichneu for micropython (HEAP=82180) - done - fails
+Flashing nsichneu for micropython (HEAP=106626) - done - fails
+Flashing nsichneu for micropython (HEAP=118849) - done - fails
+Flashing nsichneu for micropython (HEAP=124960) - done - fails
+Flashing nsichneu for micropython (HEAP=128016) - done - runs
+Flashing nsichneu for micropython (HEAP=126488) - done - runs
+Flashing nsichneu for micropython (HEAP=125724) - done - runs
+Flashing nsichneu for micropython (HEAP=125342) - done - runs
+Flashing nsichneu for micropython (HEAP=125151) - done - runs
+Flashing nsichneu for micropython (HEAP=125055) - done - fails
+nsichneu for micropython HEAP: measured 24658, runs with 125151 (5.08x)
+Flashing nsichneu for micropython (check {'HEAP': 137667, 'RIOT_STACK': 1108}) - done - runs
+=== nsichneu for micropython HEAP=125151 ===
+=== nsichneu for micropython RIOT_STACK=1007 ===
+Flashing nsichneu for femto-container (LOG_MEMORY) - done - runs
+nsichneu for femto-container measured: {'STACK': 64, 'RIOT_STACK': 1259}
+Flashing nsichneu for femto-container (check {'STACK': 72, 'RIOT_STACK': 1385}) - done - runs
+=== nsichneu for femto-container STACK=64 ===
+=== nsichneu for femto-container RIOT_STACK=1259 ===
+Flashing nsichneu for micro-bpf (LOG_MEMORY) - done - fails
+=== nsichneu for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;12344;Error in thread KernelPID(1) (main):
+	panicked at /artifacts/external/vm/src/interpreter_generic.rs:34:67:
+	called `Result::unwrap()` on an `Err` value: Error { kind: Other, error: "Could not find a function with name main" }
+Flashing nsichneu for wamr (LOG_MEMORY) - done - runs
+nsichneu for wamr measured: {'STACK': 400, 'RIOT_STACK': 2252}
+Flashing nsichneu for wamr (check {'STACK': 441, 'RIOT_STACK': 2478}) - done - runs
+=== nsichneu for wamr STACK=400 ===
+=== nsichneu for wamr RIOT_STACK=2252 ===
+Flashing nsichneu for wamr-fast (LOG_MEMORY) - done - runs
+nsichneu for wamr-fast measured: {'STACK': 360, 'RIOT_STACK': 2076}
+Flashing nsichneu for wamr-fast (check {'STACK': 397, 'RIOT_STACK': 2284}) - done - runs
+=== nsichneu for wamr-fast STACK=360 ===
+=== nsichneu for wamr-fast RIOT_STACK=2076 ===
+Flashing slre for native (LOG_MEMORY) - done - runs
+slre for native measured: {'RIOT_STACK': 883}
+Flashing slre for native (check {'RIOT_STACK': 972}) - done - runs
+=== slre for native RIOT_STACK=883 ===
+Flashing slre for jerryscript (LOG_MEMORY) - done - runs
+slre for jerryscript measured: {'STACK': 3, 'HEAP': 10, 'RIOT_STACK': 3835}
+Flashing slre for jerryscript (HEAP=14) - done - runs
+Flashing slre for jerryscript (HEAP=11) - done - runs
+Flashing slre for jerryscript (HEAP=10) - done - runs
+slre for jerryscript HEAP: measured 10, runs with 10 (1.00x)
+Flashing slre for jerryscript (check {'STACK': 4, 'HEAP': 11, 'RIOT_STACK': 4219}) - done - runs
+=== slre for jerryscript STACK=3 ===
+=== slre for jerryscript HEAP=10 ===
+=== slre for jerryscript RIOT_STACK=3835 ===
+Flashing slre for lua (LOG_MEMORY) - done - runs
+slre for lua measured: {'HEAP': 36168, 'RIOT_STACK': 2719}
+Flashing slre for lua (HEAP=48827) - done - runs
+Flashing slre for lua (HEAP=42497) - done - fails
+Flashing slre for lua (HEAP=45662) - done - fails
+Flashing slre for lua (HEAP=47244) - done - fails
+Flashing slre for lua (HEAP=48035) - done - runs
+Flashing slre for lua (HEAP=47639) - done - runs
+Flashing slre for lua (HEAP=47441) - done - fails
+Flashing slre for lua (HEAP=47540) - done - runs
+slre for lua HEAP: measured 36168, runs with 47540 (1.31x)
+Flashing slre for lua (check {'HEAP': 52295, 'RIOT_STACK': 2991}) - done - runs
+=== slre for lua HEAP=47540 ===
+=== slre for lua RIOT_STACK=2719 ===
+Flashing slre for micropython (LOG_MEMORY) - done - runs
+slre for micropython measured: {'HEAP': 36962, 'RIOT_STACK': 4755}
+Flashing slre for micropython (HEAP=49899) - done - runs
+Flashing slre for micropython (HEAP=43430) - done - runs
+Flashing slre for micropython (HEAP=40195) - done - runs
+Flashing slre for micropython (HEAP=38578) - done - runs
+Flashing slre for micropython (HEAP=37769) - done - runs
+Flashing slre for micropython (HEAP=37365) - done - runs
+Flashing slre for micropython (HEAP=37163) - done - runs
+Flashing slre for micropython (HEAP=37062) - done - runs
+Flashing slre for micropython (HEAP=37011) - done - fails
+slre for micropython HEAP: measured 36962, runs with 37062 (1.00x)
+Flashing slre for micropython (check {'HEAP': 40769, 'RIOT_STACK': 5231}) - done - runs
+=== slre for micropython HEAP=37062 ===
+=== slre for micropython RIOT_STACK=4755 ===
+Flashing slre for femto-container (LOG_MEMORY) - done - runs
+slre for femto-container measured: {'STACK': 1536, 'RIOT_STACK': 1259}
+Flashing slre for femto-container (check {'STACK': 1696, 'RIOT_STACK': 1385}) - done - runs
+=== slre for femto-container STACK=1536 ===
+=== slre for femto-container RIOT_STACK=1259 ===
+Flashing slre for micro-bpf (LOG_MEMORY) - done - fails
+=== slre for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;2817;Error in thread KernelPID(1) (main):
+	panicked at /artifacts/external/vm/src/interpreter_generic.rs:34:67:
+	called `Result::unwrap()` on an `Err` value: Error { kind: Other, error: "Could not find a function with name main" }
+Flashing slre for wamr (LOG_MEMORY) - done - runs
+slre for wamr measured: {'STACK': 3268, 'RIOT_STACK': 2312}
+Flashing slre for wamr (check {'STACK': 3595, 'RIOT_STACK': 2544}) - done - runs
+=== slre for wamr STACK=3268 ===
+=== slre for wamr RIOT_STACK=2312 ===
+Flashing slre for wamr-fast (LOG_MEMORY) - done - runs
+slre for wamr-fast measured: {'STACK': 1968, 'RIOT_STACK': 2048}
+Flashing slre for wamr-fast (check {'STACK': 2165, 'RIOT_STACK': 2253}) - done - runs
+=== slre for wamr-fast STACK=1968 ===
+=== slre for wamr-fast RIOT_STACK=2048 ===
+Flashing statemate for native (LOG_MEMORY) - done - runs
+statemate for native measured: {'RIOT_STACK': 511}
+Flashing statemate for native (check {'RIOT_STACK': 563}) - done - runs
+=== statemate for native RIOT_STACK=511 ===
+Flashing statemate for jerryscript (LOG_MEMORY) - done - runs
+statemate for jerryscript measured: {'STACK': 1, 'HEAP': 15, 'RIOT_STACK': 1507}
+Flashing statemate for jerryscript (HEAP=21) - done - runs
+Flashing statemate for jerryscript (HEAP=17) - done - runs
+Flashing statemate for jerryscript (HEAP=15) - done - runs
+statemate for jerryscript HEAP: measured 15, runs with 15 (1.00x)
+Flashing statemate for jerryscript (check {'STACK': 2, 'HEAP': 17, 'RIOT_STACK': 1658}) - done - runs
+=== statemate for jerryscript STACK=1 ===
+=== statemate for jerryscript HEAP=15 ===
+=== statemate for jerryscript RIOT_STACK=1507 ===
+Flashing statemate for lua (LOG_MEMORY) - done - runs
+statemate for lua measured: {'HEAP': 38563, 'RIOT_STACK': 2919}
+Flashing statemate for lua (HEAP=52061) - done - fails
+statemate for lua: HEAP=52061 (1.35x measured) fails, widening up to the configured 65536
+Flashing statemate for lua (HEAP=65536) - done - runs
+Flashing statemate for lua (HEAP=58798) - done - runs
+Flashing statemate for lua (HEAP=55429) - done - fails
+Flashing statemate for lua (HEAP=57113) - done - runs
+Flashing statemate for lua (HEAP=56271) - done - fails
+Flashing statemate for lua (HEAP=56692) - done - fails
+Flashing statemate for lua (HEAP=56902) - done - fails
+Flashing statemate for lua (HEAP=57007) - done - fails
+Flashing statemate for lua (HEAP=57060) - done - fails
+statemate for lua HEAP: measured 38563, runs with 57113 (1.48x)
+Flashing statemate for lua (check {'HEAP': 62825, 'RIOT_STACK': 3211}) - done - runs
+=== statemate for lua HEAP=57113 ===
+=== statemate for lua RIOT_STACK=2919 ===
+Flashing statemate for micropython (LOG_MEMORY) - done - runs
+statemate for micropython measured: {'HEAP': 40700, 'RIOT_STACK': 1647}
+Flashing statemate for micropython (HEAP=54945) - done - runs
+Flashing statemate for micropython (HEAP=47822) - done - runs
+Flashing statemate for micropython (HEAP=44260) - done - runs
+Flashing statemate for micropython (HEAP=42479) - done - runs
+Flashing statemate for micropython (HEAP=41589) - done - runs
+Flashing statemate for micropython (HEAP=41144) - done - fails
+Flashing statemate for micropython (HEAP=41366) - done - fails
+Flashing statemate for micropython (HEAP=41477) - done - fails
+Flashing statemate for micropython (HEAP=41533) - done - fails
+statemate for micropython HEAP: measured 40700, runs with 41589 (1.02x)
+Flashing statemate for micropython (check {'HEAP': 45748, 'RIOT_STACK': 1812}) - done - runs
+=== statemate for micropython HEAP=41589 ===
+=== statemate for micropython RIOT_STACK=1647 ===
+Flashing statemate for femto-container (LOG_MEMORY) - done - runs
+statemate for femto-container measured: {'STACK': 448, 'RIOT_STACK': 1259}
+Flashing statemate for femto-container (check {'STACK': 496, 'RIOT_STACK': 1385}) - done - runs
+=== statemate for femto-container STACK=448 ===
+=== statemate for femto-container RIOT_STACK=1259 ===
+Flashing statemate for micro-bpf (LOG_MEMORY) - done - fails
+=== statemate for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;3736;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Error: memory access violation at address 0x20001570" }
+Flashing statemate for wamr (LOG_MEMORY) - done - runs
+statemate for wamr measured: {'STACK': 684, 'RIOT_STACK': 2312}
+Flashing statemate for wamr (check {'STACK': 753, 'RIOT_STACK': 2544}) - done - runs
+=== statemate for wamr STACK=684 ===
+=== statemate for wamr RIOT_STACK=2312 ===
+Flashing statemate for wamr-fast (LOG_MEMORY) - done - runs
+statemate for wamr-fast measured: {'STACK': 444, 'RIOT_STACK': 2272}
+Flashing statemate for wamr-fast (check {'STACK': 489, 'RIOT_STACK': 2500}) - done - runs
+=== statemate for wamr-fast STACK=444 ===
+=== statemate for wamr-fast RIOT_STACK=2272 ===
+Flashing tarfind for native (LOG_MEMORY) - done - runs
+tarfind for native measured: {'RIOT_STACK': 511}
+Flashing tarfind for native (check {'RIOT_STACK': 563}) - done - runs
+=== tarfind for native RIOT_STACK=511 ===
+Flashing tarfind for jerryscript (LOG_MEMORY) - done - runs
+tarfind for jerryscript measured: {'STACK': 1, 'HEAP': 15, 'RIOT_STACK': 1635}
+Flashing tarfind for jerryscript (HEAP=21) - done - runs
+Flashing tarfind for jerryscript (HEAP=17) - done - runs
+Flashing tarfind for jerryscript (HEAP=15) - done - runs
+tarfind for jerryscript HEAP: measured 15, runs with 15 (1.00x)
+Flashing tarfind for jerryscript (check {'STACK': 2, 'HEAP': 17, 'RIOT_STACK': 1799}) - done - runs
+=== tarfind for jerryscript STACK=1 ===
+=== tarfind for jerryscript HEAP=15 ===
+=== tarfind for jerryscript RIOT_STACK=1635 ===
+Flashing tarfind for lua (LOG_MEMORY) - done - runs
+tarfind for lua measured: {'HEAP': 40722, 'RIOT_STACK': 2207}
+Flashing tarfind for lua (HEAP=54975) - done - runs
+Flashing tarfind for lua (HEAP=47848) - done - runs
+Flashing tarfind for lua (HEAP=44284) - done - fails
+Flashing tarfind for lua (HEAP=46066) - done - fails
+Flashing tarfind for lua (HEAP=46957) - done - fails
+Flashing tarfind for lua (HEAP=47402) - done - runs
+Flashing tarfind for lua (HEAP=47179) - done - fails
+Flashing tarfind for lua (HEAP=47290) - done - fails
+Flashing tarfind for lua (HEAP=47346) - done - runs
+tarfind for lua HEAP: measured 40722, runs with 47346 (1.16x)
+Flashing tarfind for lua (check {'HEAP': 52081, 'RIOT_STACK': 2428}) - done - runs
+=== tarfind for lua HEAP=47346 ===
+=== tarfind for lua RIOT_STACK=2207 ===
+Flashing tarfind for micropython (LOG_MEMORY) - done - runs
+tarfind for micropython measured: {'HEAP': 7315, 'RIOT_STACK': 1771}
+Flashing tarfind for micropython (HEAP=9876) - done - runs
+Flashing tarfind for micropython (HEAP=8595) - done - runs
+Flashing tarfind for micropython (HEAP=7954) - done - fails
+Flashing tarfind for micropython (HEAP=8274) - done - fails
+Flashing tarfind for micropython (HEAP=8434) - done - fails
+Flashing tarfind for micropython (HEAP=8514) - done - fails
+tarfind for micropython HEAP: measured 7315, runs with 8595 (1.17x)
+Flashing tarfind for micropython (check {'HEAP': 9455, 'RIOT_STACK': 1949}) - done - fails
+=== tarfind for micropython FAILED: check run with {'HEAP': 9455, 'RIOT_STACK': 1949} (minimums {'HEAP': 8595, 'RIOT_STACK': 1771}) failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	Exception...
+	Traceback (most recent call last):
+	  File "<stdin>", line 67, in <module>
+	  File "<stdin>", line 61, in benchmark
+	  File "<stdin>", line 41, in benchmark_body
+	MemoryError: memory allocation failed, allocating 256 bytes
+Flashing tarfind for femto-container (LOG_MEMORY) - done - runs
+tarfind for femto-container measured: {'STACK': 24, 'RIOT_STACK': 1259}
+Flashing tarfind for femto-container (check {'STACK': 32, 'RIOT_STACK': 1385}) - done - runs
+=== tarfind for femto-container STACK=24 ===
+=== tarfind for femto-container RIOT_STACK=1259 ===
+Flashing tarfind for micro-bpf (LOG_MEMORY) - done - fails
+=== tarfind for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;193;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Error: memory access violation at address 0x20003910" }
+Flashing tarfind for wamr (LOG_MEMORY) - done - runs
+tarfind for wamr measured: {'STACK': 516, 'RIOT_STACK': 2296}
+Flashing tarfind for wamr (check {'STACK': 568, 'RIOT_STACK': 2526}) - done - runs
+=== tarfind for wamr STACK=516 ===
+=== tarfind for wamr RIOT_STACK=2296 ===
+Flashing tarfind for wamr-fast (LOG_MEMORY) - done - runs
+tarfind for wamr-fast measured: {'STACK': 332, 'RIOT_STACK': 2272}
+Flashing tarfind for wamr-fast (check {'STACK': 366, 'RIOT_STACK': 2500}) - done - runs
+=== tarfind for wamr-fast STACK=332 ===
+=== tarfind for wamr-fast RIOT_STACK=2272 ===
+Flashing ud for native (LOG_MEMORY) - done - runs
+ud for native measured: {'RIOT_STACK': 687}
+Flashing ud for native (check {'RIOT_STACK': 756}) - done - runs
+=== ud for native RIOT_STACK=687 ===
+Flashing ud for jerryscript (LOG_MEMORY) - done - runs
+ud for jerryscript measured: {'STACK': 1, 'HEAP': 5, 'RIOT_STACK': 1587}
+Flashing ud for jerryscript (HEAP=7) - done - runs
+Flashing ud for jerryscript (HEAP=5) - done - runs
+ud for jerryscript HEAP: measured 5, runs with 5 (1.00x)
+Flashing ud for jerryscript (check {'STACK': 2, 'HEAP': 6, 'RIOT_STACK': 1746}) - done - runs
+=== ud for jerryscript STACK=1 ===
+=== ud for jerryscript HEAP=5 ===
+=== ud for jerryscript RIOT_STACK=1587 ===
+Flashing ud for lua (LOG_MEMORY) - done - runs
+ud for lua measured: {'HEAP': 17483, 'RIOT_STACK': 2327}
+Flashing ud for lua (HEAP=23603) - done - runs
+Flashing ud for lua (HEAP=20542) - done - fails
+Flashing ud for lua (HEAP=22072) - done - fails
+Flashing ud for lua (HEAP=22837) - done - fails
+Flashing ud for lua (HEAP=23220) - done - fails
+Flashing ud for lua (HEAP=23411) - done - runs
+Flashing ud for lua (HEAP=23315) - done - runs
+ud for lua HEAP: measured 17483, runs with 23315 (1.33x)
+Flashing ud for lua (check {'HEAP': 25647, 'RIOT_STACK': 2560}) - done - runs
+=== ud for lua HEAP=23315 ===
+=== ud for lua RIOT_STACK=2327 ===
+Flashing ud for micropython (LOG_MEMORY) - done - runs
+ud for micropython measured: {'HEAP': 6079, 'RIOT_STACK': 1403}
+Flashing ud for micropython (HEAP=8207) - done - runs
+Flashing ud for micropython (HEAP=7142) - done - runs
+Flashing ud for micropython (HEAP=6610) - done - fails
+Flashing ud for micropython (HEAP=6876) - done - fails
+Flashing ud for micropython (HEAP=7009) - done - runs
+Flashing ud for micropython (HEAP=6942) - done - fails
+ud for micropython HEAP: measured 6079, runs with 7009 (1.15x)
+Flashing ud for micropython (check {'HEAP': 7710, 'RIOT_STACK': 1544}) - done - runs
+=== ud for micropython HEAP=7009 ===
+=== ud for micropython RIOT_STACK=1403 ===
+Flashing ud for femto-container (LOG_MEMORY) - done - runs
+ud for femto-container measured: {'STACK': 464, 'RIOT_STACK': 1259}
+Flashing ud for femto-container (check {'STACK': 512, 'RIOT_STACK': 1385}) - done - runs
+=== ud for femto-container STACK=464 ===
+=== ud for femto-container RIOT_STACK=1259 ===
+Flashing ud for micro-bpf (LOG_MEMORY) - done - runs
+ud for micro-bpf measured: {'RIOT_STACK': 3516}
+Flashing ud for micro-bpf (check {'RIOT_STACK': 3868}) - done - runs
+=== ud for micro-bpf RIOT_STACK=3516 ===
+Flashing ud for wamr (LOG_MEMORY) - done - runs
+ud for wamr measured: {'STACK': 492, 'RIOT_STACK': 2252}
+Flashing ud for wamr (check {'STACK': 542, 'RIOT_STACK': 2478}) - done - runs
+=== ud for wamr STACK=492 ===
+=== ud for wamr RIOT_STACK=2252 ===
+Flashing ud for wamr-fast (LOG_MEMORY) - done - runs
+ud for wamr-fast measured: {'STACK': 436, 'RIOT_STACK': 2048}
+Flashing ud for wamr-fast (check {'STACK': 480, 'RIOT_STACK': 2253}) - done - runs
+=== ud for wamr-fast STACK=436 ===
+=== ud for wamr-fast RIOT_STACK=2048 ===
+Flashing xgboost for native (LOG_MEMORY) - done - runs
+xgboost for native measured: {'RIOT_STACK': 511}
+Flashing xgboost for native (check {'RIOT_STACK': 563}) - done - runs
+=== xgboost for native RIOT_STACK=511 ===
+Flashing xgboost for jerryscript (LOG_MEMORY) - done - runs
+xgboost for jerryscript measured: {'STACK': 1, 'HEAP': 48, 'RIOT_STACK': 1779}
+Flashing xgboost for jerryscript (HEAP=65) - done - runs
+Flashing xgboost for jerryscript (HEAP=56) - done - runs
+Flashing xgboost for jerryscript (HEAP=51) - done - runs
+Flashing xgboost for jerryscript (HEAP=49) - done - runs
+Flashing xgboost for jerryscript (HEAP=48) - done - runs
+xgboost for jerryscript HEAP: measured 48, runs with 48 (1.00x)
+Flashing xgboost for jerryscript (check {'STACK': 2, 'HEAP': 53, 'RIOT_STACK': 1957}) - done - runs
+=== xgboost for jerryscript STACK=1 ===
+=== xgboost for jerryscript HEAP=48 ===
+=== xgboost for jerryscript RIOT_STACK=1779 ===
+Flashing xgboost for lua (LOG_MEMORY) - done - runs
+xgboost for lua measured: {'HEAP': 141001, 'RIOT_STACK': 2215}
+Flashing xgboost for lua (HEAP=190352) - done - runs
+Flashing xgboost for lua (HEAP=165676) - done - runs
+Flashing xgboost for lua (HEAP=153338) - done - runs
+Flashing xgboost for lua (HEAP=147169) - done - runs
+Flashing xgboost for lua (HEAP=144084) - done - fails
+Flashing xgboost for lua (HEAP=145626) - done - runs
+Flashing xgboost for lua (HEAP=144855) - done - fails
+Flashing xgboost for lua (HEAP=145240) - done - fails
+Flashing xgboost for lua (HEAP=145433) - done - fails
+Flashing xgboost for lua (HEAP=145529) - done - runs
+xgboost for lua HEAP: measured 141001, runs with 145529 (1.03x)
+Flashing xgboost for lua (check {'HEAP': 160082, 'RIOT_STACK': 2437}) - done - runs
+=== xgboost for lua HEAP=145529 ===
+=== xgboost for lua RIOT_STACK=2215 ===
+Flashing xgboost for micropython (LOG_MEMORY) - done - runs
+xgboost for micropython measured: {'HEAP': 52192, 'RIOT_STACK': 1411}
+Flashing xgboost for micropython (HEAP=70460) - done - runs
+Flashing xgboost for micropython (HEAP=61325) - done - runs
+Flashing xgboost for micropython (HEAP=56758) - done - fails
+Flashing xgboost for micropython (HEAP=59041) - done - fails
+Flashing xgboost for micropython (HEAP=60183) - done - runs
+Flashing xgboost for micropython (HEAP=59612) - done - fails
+Flashing xgboost for micropython (HEAP=59897) - done - fails
+Flashing xgboost for micropython (HEAP=60040) - done - fails
+Flashing xgboost for micropython (HEAP=60111) - done - fails
+xgboost for micropython HEAP: measured 52192, runs with 60183 (1.15x)
+Flashing xgboost for micropython (check {'HEAP': 66202, 'RIOT_STACK': 1553}) - done - runs
+=== xgboost for micropython HEAP=60183 ===
+=== xgboost for micropython RIOT_STACK=1411 ===
+Flashing xgboost for femto-container (LOG_MEMORY) - done - runs
+xgboost for femto-container measured: {'STACK': 96, 'RIOT_STACK': 1259}
+Flashing xgboost for femto-container (check {'STACK': 112, 'RIOT_STACK': 1385}) - done - runs
+=== xgboost for femto-container STACK=96 ===
+=== xgboost for femto-container RIOT_STACK=1259 ===
+Flashing xgboost for micro-bpf (LOG_MEMORY) - done - fails
+=== xgboost for micro-bpf FAILED: measurement run failed ===
+STDOUT:
+	=== Benchmark Begins ===
+	iteration;init_runtime_us;load_program_us;execution_time_us;correct
+	0;0;218;Error in thread KernelPID(1) (main):
+	panicked at src/lib.rs:212:26:
+	programm execution failed: Error { kind: Other, error: "Error: memory access violation at address 0x20001598" }
+Flashing xgboost for wamr (LOG_MEMORY) - done - runs
+xgboost for wamr measured: {'STACK': 548, 'RIOT_STACK': 2028}
+Flashing xgboost for wamr (check {'STACK': 603, 'RIOT_STACK': 2231}) - done - runs
+=== xgboost for wamr STACK=548 ===
+=== xgboost for wamr RIOT_STACK=2028 ===
+Flashing xgboost for wamr-fast (LOG_MEMORY) - done - runs
+xgboost for wamr-fast measured: {'STACK': 468, 'RIOT_STACK': 2076}
+Flashing xgboost for wamr-fast (check {'STACK': 515, 'RIOT_STACK': 2284}) - done - runs
+=== xgboost for wamr-fast STACK=468 ===
+=== xgboost for wamr-fast RIOT_STACK=2076 ===
+Wrote output to ./data/memory/memory_requirements.csv
+10 benchmark(s) failed and keep their config values:
+	huffbench for micro-bpf: measurement run failed
+	md5 for micro-bpf: measurement run failed
+	mont64 for micro-bpf: measurement run failed
+	nettle-sha256 for micro-bpf: measurement run failed
+	nsichneu for micro-bpf: measurement run failed
+	slre for micro-bpf: measurement run failed
+	statemate for micro-bpf: measurement run failed
+	tarfind for micropython: check run with {'HEAP': 9455, 'RIOT_STACK': 1949} (minimums {'HEAP': 8595, 'RIOT_STACK': 1771}) failed
+	tarfind for micro-bpf: measurement run failed
+	xgboost for micro-bpf: measurement run failed

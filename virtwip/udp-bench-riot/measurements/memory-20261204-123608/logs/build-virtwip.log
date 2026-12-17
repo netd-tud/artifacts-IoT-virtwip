@@ -1,0 +1,1697 @@
+make: Entering directory '/home/leo/projects/virtwip/udp-bench-riot/app'
+Building application "udp-bench-riot" for "nrf52840dk" with CPU "nrf52".
+
+Private testing pid.codes USB VID/PID used!, do not use it outside of test environments!
+MUST NOT be used on any device redistributed, sold or manufactured, VID/PID is not unique!
+Warning: PKG_SOURCE_LOCAL in use! Remember to remove it before committing!
+Warning: PKG_SOURCE_LOCAL in use! Remember to remove it before committing!
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/cmsis/ 
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/femto-container/ 
+Warning: PKG_SOURCE_LOCAL in use! Remember to remove it before committing!
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/femto-container/src -f /home/leo/projects/virtwip/RIOT/pkg/femto-container/Makefile.femto MODULE=femto-container
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/ 
+"make" -C /home/leo/projects/virtwip/RIOT/build/pkg/mpaland-printf -f /home/leo/projects/virtwip/RIOT/pkg/mpaland-printf/mpaland-printf.mk
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/ 
+Warning: PKG_SOURCE_LOCAL in use! Remember to remove it before committing!
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/api_lib.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/api_lib.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/api_msg.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/api_msg.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/err.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/err.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/if_api.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/if_api.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/netbuf.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netbuf.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/netdb.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netdb.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/netifapi.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netifapi.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/sockets.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/sockets.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/api/tcpip.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/tcpip.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/altcp_alloc.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp_alloc.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/altcp.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/altcp_tcp.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp_tcp.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/def.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/def.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/dns.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/dns.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/inet_chksum.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/inet_chksum.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/init.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/init.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ip.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ip.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/mem.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/mem.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/memp.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/memp.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/netif.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/netif.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/pbuf.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/pbuf.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/raw.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/raw.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/stats.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/stats.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/sys.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/sys.ll
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/netif.c:310:56: warning: comparison between pointer and integer ('netif_init_fn' (aka 'unsigned long') and 'void *') [-Wpointer-integer-compare]
+  310 |   LWIP_ERROR("netif_add: No init function given", init != NULL, return NULL);
+      |                                                   ~~~~ ^  ~~~~
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include/lwip/debug.h:130:61: note: expanded from macro 'LWIP_ERROR'
+  130 | #define LWIP_ERROR(message, expression, handler) do { if (!(expression)) { \
+      |                                                             ^~~~~~~~~~
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/tcp.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/tcp_in.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp_in.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/tcp_out.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp_out.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/timeouts.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/timeouts.ll
+1 warning generated.
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/udp.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/udp.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/dhcp6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/dhcp6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/ethip6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ethip6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/icmp6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/icmp6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/inet6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/inet6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/ip6_addr.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6_addr.ll
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/timeouts.c:386:17: warning: comparison between pointer and integer ('sys_timeout_handler' (aka 'sys_timeout_handler_option') and 'void *') [-Wpointer-integer-compare]
+  386 |     if (handler != NULL) {
+      |         ~~~~~~~ ^  ~~~~
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/ip6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/ip6_frag.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6_frag.ll
+1 warning generated.
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/mld6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/mld6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/core/ipv6/nd6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/nd6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/bridgeif.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/bridgeif.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/bridgeif_fdb.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/bridgeif_fdb.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/ethernet.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/ethernet.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/lowpan6_ble.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6_ble.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/lowpan6.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/lowpan6_common.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6_common.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/bpf_trap.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/bpf_trap.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/custom_impl.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/custom_impl.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/entry_points.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/entry_points.ll
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/lowpan6_ble.c:239:76: warning: comparison between pointer and integer ('netif_linkoutput_fn' (aka 'unsigned long') and 'void *') [-Wpointer-integer-compare]
+  239 |   LWIP_ASSERT("lowpan6_frag: netif->linkoutput not set", netif->linkoutput != NULL);
+      |                                                          ~~~~~~~~~~~~~~~~~ ^  ~~~~
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include/lwip/debug.h:116:52: note: expanded from macro 'LWIP_ASSERT'
+  116 | #define LWIP_ASSERT(message, assertion) do { if (!(assertion)) { \
+      |                                                    ^~~~~~~~~
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/netif/lowpan6.c:355:76: warning: comparison between pointer and integer ('netif_linkoutput_fn' (aka 'unsigned long') and 'void *') [-Wpointer-integer-compare]
+  355 |   LWIP_ASSERT("lowpan6_frag: netif->linkoutput not set", netif->linkoutput != NULL);
+      |                                                          ~~~~~~~~~~~~~~~~~ ^  ~~~~
+/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include/lwip/debug.h:116:52: note: expanded from macro 'LWIP_ASSERT'
+  116 | #define LWIP_ASSERT(message, assertion) do { if (!(assertion)) { \
+      |                                                    ^~~~~~~~~
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/layout.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/layout.ll
+1 warning generated.
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/sys_arch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/sys_arch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/lwip_cyclic_timer_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/lwip_cyclic_timer_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netifapi_errt_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netifapi_errt_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netifapi_void_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netifapi_void_fn_dispatch.ll
+1 warning generated.
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netif_input_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_input_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netif_mac_filter_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_mac_filter_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netif_output_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_output_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/netif_output_ip6_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_output_ip6_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/pbuf_free_custom_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/pbuf_free_custom_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/raw_recv_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/raw_recv_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/sys_timeout_handler_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/sys_timeout_handler_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/tcpip_api_call_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/tcpip_api_call_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/tcpip_callback_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/tcpip_callback_fn_dispatch.ll
+clang -nostdinc -isystem `clang -print-file-name=include` \
+	-Wno-unused-value -Wno-pointer-sign -g3\
+	-Wno-compare-distinct-pointer-types \
+	-Wno-gnu-variable-sized-type-not-at-end \
+	-Wno-address-of-packed-member -Wno-tautological-compare \
+	-Wno-unknown-warning-option -fstack-size-section \
+	-fno-builtin \
+	-DVIRTWIP_VM=1 -fshort-enums -funsigned-char \
+	-I/home/leo/projects/virtwip/RIOT/build/pkg/virtwip/src/include -I/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_config -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_vm -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include_shared -I/home/leo/projects/virtwip/RIOT/pkg/femto-container/include_vm \
+	-Os -emit-llvm -c /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib_vm/icd/udp_recv_fn_dispatch.c -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/udp_recv_fn_dispatch.ll
+entries=$(printf '#include "virtwip_entries.h"\nVIRTWIP_ENTRIES(VIRTWIP_KEEP)\n' | clang -E -P -x c -I/home/leo/projects/virtwip/RIOT/pkg/virtwip/include/ '-DVIRTWIP_KEEP(id, name)=VIRTWIP_KEPT_ ## name' - | grep -o 'VIRTWIP_KEPT_[A-Za-z0-9_]*' | sed 's/^VIRTWIP_KEPT_//') && \
+if [ -z "$entries" ]; then \
+	echo "/home/leo/projects/virtwip/RIOT/pkg/virtwip/include/virtwip_entries.h: no entry points in VIRTWIP_ENTRIES" >&2; exit 1; \
+fi && \
+printf '%s\n' $entries tcpip_thread __bpf_trap > /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/exports.txt
+llvm-link-21 /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/api_lib.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/api_msg.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/err.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/if_api.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netbuf.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netdb.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/netifapi.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/sockets.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/api/tcpip.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp_alloc.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/altcp_tcp.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/def.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/dns.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/inet_chksum.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/init.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ip.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/mem.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/memp.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/netif.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/pbuf.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/raw.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/stats.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/sys.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp_in.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/tcp_out.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/timeouts.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/udp.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/dhcp6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ethip6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/icmp6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/inet6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6_addr.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/ip6_frag.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/mld6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/core/ipv6/nd6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/bridgeif.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/bridgeif_fdb.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/ethernet.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6_ble.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/src/netif/lowpan6_common.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/bpf_trap.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/custom_impl.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/entry_points.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/layout.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/sys_arch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/lwip_cyclic_timer_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netifapi_errt_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netifapi_void_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_input_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_mac_filter_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_output_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/netif_output_ip6_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/pbuf_free_custom_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/raw_recv_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/sys_timeout_handler_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/tcpip_api_call_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/tcpip_callback_fn_dispatch.ll /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/icd/udp_recv_fn_dispatch.ll -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/combined.ll
+opt /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/combined.ll -passes=internalize,globaldce \
+	-internalize-public-api-file=/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/exports.txt \
+	-o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/pruned.bc
+llc /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/pruned.bc -march=bpf -mcpu=v3 -mattr=+alu32 \
+	-filetype=obj -stack-size-section -o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/lwip.o
+/home/leo/projects/virtwip/RIOT/build/pkg/femto-container/tools/gen_embpf.py -d generate --names /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/exports.txt /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/lwip.o /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip/lwip.bin
+Skipping '' (not emitted)
+Skipping '.strtab' (not emitted)
+Skipping '.rel.text' (not emitted)
+Skipping '.stack_sizes' (not emitted)
+Skipping '.rel.stack_sizes' (not emitted)
+Merged '.rodata.str1.1' into '.rodata' at +0x0
+Reserved 8302 B of .bss for '.bss' at +0x0
+Merged '.data.rel.ro' into '.data' at +0x0
+Skipping '.rel.data.rel.ro' (not emitted)
+Skipping '.debug_loclists' (not emitted)
+Skipping '.debug_abbrev' (not emitted)
+Skipping '.debug_info' (not emitted)
+Skipping '.rel.debug_info' (not emitted)
+Skipping '.debug_rnglists' (not emitted)
+Skipping '.debug_str_offsets' (not emitted)
+Skipping '.rel.debug_str_offsets' (not emitted)
+Skipping '.debug_str' (not emitted)
+Skipping '.debug_addr' (not emitted)
+Skipping '.rel.debug_addr' (not emitted)
+Skipping '.BTF' (not emitted)
+Skipping '.rel.BTF' (not emitted)
+Skipping '.BTF.ext' (not emitted)
+Skipping '.rel.BTF.ext' (not emitted)
+Skipping '.eh_frame' (not emitted)
+Skipping '.rel.eh_frame' (not emitted)
+Skipping '.debug_line' (not emitted)
+Skipping '.rel.debug_line' (not emitted)
+Skipping '.debug_line_str' (not emitted)
+Skipping '.symtab' (not emitted)
+Function 'netconn_new_with_proto_and_callback' at 0x0, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_alloc' at 0xc88, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_send_msg_wait_sem' at 0x1df8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_sem_free' at 0x19990, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mbox_free' at 0x199e8, stack 0 B, name at rodata+0x1c3d
+Function 'memp_free' at 0x3a60, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_delete' at 0x200, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_free' at 0xe28, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_getaddr' at 0x2b8, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_bind' at 0x358, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_connect' at 0x3e0, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_recv_data_prepare' at 0x468, stack 0 B, name at rodata+0x1c3d
+Function 'virtwip_sys_protect' at 0x19ae8, stack 0 B, name at rodata+0x1c3d
+Function 'virtwip_sys_unprotect' at 0x19af8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_arch_mbox_tryfetch' at 0x19ab0, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_err' at 0x600, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_recv_data_abort' at 0x660, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_recv_data_finish' at 0x668, stack 0 B, name at rodata+0x1c3d
+Function 'netconn_sendto' at 0x758, stack 64 B, name at rodata+0x1c3d
+Function 'netconn_send' at 0x878, stack 64 B, name at rodata+0x1c3d
+Function 'recv_udp' at 0x8f0, stack 8 B, name at rodata+0x1c3d
+Function 'pbuf_free' at 0x4d58, stack 0 B, name at rodata+0x1c3d
+Function 'memp_malloc' at 0x3988, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mbox_trypost' at 0x19a00, stack 0 B, name at rodata+0x1c3d
+Function 'netbuf_delete' at 0x16e0, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_newconn' at 0xb90, stack 0 B, name at rodata+0x1c3d
+Function 'udp_new_ip_type' at 0x7f50, stack 0 B, name at rodata+0x1c3d
+Function 'udp_recv' at 0x7e40, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mbox_new' at 0x199a8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_sem_new' at 0x19948, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_delconn' at 0xf28, stack 8 B, name at rodata+0x1c3d
+Function 'udp_remove' at 0x7e60, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_bind' at 0x1178, stack 0 B, name at rodata+0x1c3d
+Function 'udp_bind' at 0x74e8, stack 80 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_bind_if' at 0x11e0, stack 0 B, name at rodata+0x1c3d
+Function 'netif_get_by_index' at 0x48d8, stack 0 B, name at rodata+0x1c3d
+Function 'udp_bind_netif' at 0x7b88, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_connect' at 0x1260, stack 0 B, name at rodata+0x1c3d
+Function 'udp_connect' at 0x7bb8, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_disconnect' at 0x12d0, stack 0 B, name at rodata+0x1c3d
+Function 'udp_disconnect' at 0x7dd8, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_send' at 0x1328, stack 0 B, name at rodata+0x1c3d
+Function 'udp_send' at 0x6d60, stack 0 B, name at rodata+0x1c3d
+Function 'udp_sendto' at 0x6db0, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_write' at 0x1418, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_getaddr' at 0x1458, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_netconn_do_close' at 0x1678, stack 0 B, name at rodata+0x1c3d
+Function 'netbuf_new' at 0x1690, stack 0 B, name at rodata+0x1c3d
+Function 'custom_memset' at 0x18d48, stack 0 B, name at rodata+0x1c3d
+Function 'netbuf_alloc' at 0x1740, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_alloc' at 0x4940, stack 0 B, name at rodata+0x1c3d
+Function 'netbuf_next' at 0x1828, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_do_netif_add' at 0x1890, stack 0 B, name at rodata+0x1c3d
+Function 'netif_add' at 0x3aa0, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_do_name_to_index' at 0x18e0, stack 0 B, name at rodata+0x1c3d
+Function 'netif_name_to_index' at 0x46e8, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_do_index_to_name' at 0x1910, stack 0 B, name at rodata+0x1c3d
+Function 'netif_index_to_name' at 0x4820, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_do_netif_common' at 0x1960, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_errt_fn_dispatch' at 0x19cf0, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_void_fn_dispatch' at 0x19d48, stack 0 B, name at rodata+0x1c3d
+Function 'netifapi_netif_common' at 0x19b8, stack 40 B, name at rodata+0x1c3d
+Function 'tcpip_api_call' at 0x1e40, stack 0 B, name at rodata+0x1c3d
+Function 'sys_lock_tcpip_core' at 0x19be0, stack 0 B, name at rodata+0x1c3d
+Function 'sys_timeouts_sleeptime' at 0x6630, stack 0 B, name at rodata+0x1c3d
+Function 'sys_unlock_tcpip_core' at 0x19c28, stack 0 B, name at rodata+0x1c3d
+Function 'sys_arch_mbox_fetch' at 0x19a98, stack 0 B, name at rodata+0x1c3d
+Function 'sys_check_timeouts' at 0x6560, stack 0 B, name at rodata+0x1c3d
+Function 'netif_input_fn_dispatch' at 0x19e70, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_callback_fn_dispatch' at 0x1a2c8, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_inpkt' at 0x1c80, stack 8 B, name at rodata+0x1c3d
+Function 'tcpip_input' at 0x1dc0, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_api_call_fn_dispatch' at 0x1a1d8, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_init' at 0x1e90, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_init' at 0x2798, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mutex_new' at 0x198d8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_thread_new' at 0x19b08, stack 40 B, name at rodata+0x1c3d
+Function 'pbuf_free_int' at 0x1ff8, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_htons' at 0x2008, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_htonl' at 0x2020, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_itoa' at 0x2038, stack 8 B, name at rodata+0x1c3d
+Function 'custom_memmove' at 0x18d28, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_standard_chksum' at 0x2238, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_chksum_pseudo' at 0x2450, stack 16 B, name at rodata+0x1c3d
+Function 'ip_chksum_pseudo' at 0x2768, stack 16 B, name at rodata+0x1c3d
+Function 'sys_init' at 0x198c0, stack 0 B, name at rodata+0x1c3d
+Function 'mem_init' at 0x27d0, stack 0 B, name at rodata+0x1c3d
+Function 'memp_init' at 0x38d8, stack 0 B, name at rodata+0x1c3d
+Function 'netif_init' at 0x3a88, stack 0 B, name at rodata+0x1c3d
+Function 'udp_init' at 0x6698, stack 0 B, name at rodata+0x1c3d
+Function 'sys_timeouts_init' at 0x6458, stack 0 B, name at rodata+0x1c3d
+Function 'mem_free' at 0x28f8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mutex_lock' at 0x19918, stack 0 B, name at rodata+0x1c3d
+Function 'sys_mutex_unlock' at 0x19930, stack 0 B, name at rodata+0x1c3d
+Function 'mem_trim' at 0x2ed8, stack 16 B, name at rodata+0x1c3d
+Function 'mem_malloc' at 0x33c0, stack 0 B, name at rodata+0x1c3d
+Function 'do_memp_malloc_pool' at 0x38e0, stack 0 B, name at rodata+0x1c3d
+Function 'do_memp_free_pool' at 0x39d8, stack 0 B, name at rodata+0x1c3d
+Function 'netif_add_noaddr' at 0x3a90, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_restart_netif' at 0x12bc8, stack 0 B, name at rodata+0x1c3d
+Function 'netif_remove' at 0x3dc8, stack 0 B, name at rodata+0x1c3d
+Function 'udp_netif_ip_addr_changed' at 0x7f60, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_cleanup_netif' at 0x12a48, stack 0 B, name at rodata+0x1c3d
+Function 'netif_set_down' at 0x3f10, stack 0 B, name at rodata+0x1c3d
+Function 'netif_set_default' at 0x3f58, stack 0 B, name at rodata+0x1c3d
+Function 'netif_set_up' at 0x3f78, stack 0 B, name at rodata+0x1c3d
+Function 'netif_set_link_up' at 0x3fc0, stack 0 B, name at rodata+0x1c3d
+Function 'netif_set_link_down' at 0x4008, stack 0 B, name at rodata+0x1c3d
+Function 'netif_ip6_addr_set_state' at 0x4058, stack 0 B, name at rodata+0x1c3d
+Function 'netif_get_ip6_addr_match' at 0x41b8, stack 0 B, name at rodata+0x1c3d
+Function 'netif_create_ip6_linklocal_address' at 0x43a0, stack 32 B, name at rodata+0x1c3d
+Function 'netif_null_output_ip6' at 0x46d8, stack 0 B, name at rodata+0x1c3d
+Function 'netif_find' at 0x4728, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_alloc_reference' at 0x4c70, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_free_custom_fn_dispatch' at 0x1a0d8, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_alloced_custom' at 0x4fd8, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_realloc' at 0x5098, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_add_header' at 0x5330, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_add_header_impl' at 0x5348, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_add_header_force' at 0x5498, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_remove_header' at 0x54b0, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_header_impl' at 0x5598, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_header_force' at 0x55f8, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_clen' at 0x5610, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_ref' at 0x5648, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_cat' at 0x56e0, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_chain' at 0x5890, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_copy' at 0x58b8, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_copy_partial_pbuf' at 0x58f8, stack 24 B, name at rodata+0x1c3d
+Function 'custom_memcpy' at 0x18d08, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_copy_partial' at 0x5c30, stack 16 B, name at rodata+0x1c3d
+Function 'pbuf_take' at 0x5dc0, stack 16 B, name at rodata+0x1c3d
+Function 'pbuf_take_at' at 0x5f78, stack 8 B, name at rodata+0x1c3d
+Function 'pbuf_clone' at 0x60b0, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_get_at' at 0x6168, stack 0 B, name at rodata+0x1c3d
+Function 'pbuf_try_get_at' at 0x61e0, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_cyclic_timer' at 0x6258, stack 0 B, name at rodata+0x1c3d
+Function 'lwip_cyclic_timer_fn_dispatch' at 0x19c70, stack 0 B, name at rodata+0x1c3d
+Function 'sys_now' at 0x198c8, stack 0 B, name at rodata+0x1c3d
+Function 'sys_timeout_abs' at 0x62f0, stack 0 B, name at rodata+0x1c3d
+Function 'sys_timeout' at 0x64c0, stack 0 B, name at rodata+0x1c3d
+Function 'sys_timeout_handler_dispatch' at 0x1a148, stack 0 B, name at rodata+0x1c3d
+Function 'udp_input' at 0x66a0, stack 40 B, name at rodata+0x1c3d
+Function 'udp_recv_fn_dispatch' at 0x1a4d0, stack 0 B, name at rodata+0x1c3d
+Function 'icmp6_dest_unreach' at 0x8558, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_route' at 0x8b78, stack 0 B, name at rodata+0x1c3d
+Function 'udp_sendto_if' at 0x6e80, stack 40 B, name at rodata+0x1c3d
+Function 'udp_sendto_if_src' at 0x7098, stack 64 B, name at rodata+0x1c3d
+Function 'ip6_select_source_address' at 0x9160, stack 64 B, name at rodata+0x1c3d
+Function 'ip6_output_if_src' at 0xa998, stack 64 B, name at rodata+0x1c3d
+Function 'udp_new' at 0x7ef0, stack 0 B, name at rodata+0x1c3d
+Function 'ethip6_output' at 0x8100, stack 16 B, name at rodata+0x1c3d
+Function 'ethernet_output' at 0x12e68, stack 16 B, name at rodata+0x1c3d
+Function 'nd6_get_next_hop_addr_or_queue' at 0x11db8, stack 40 B, name at rodata+0x1c3d
+Function 'icmp6_input' at 0x8238, stack 56 B, name at rodata+0x1c3d
+Function 'nd6_input' at 0xd4c8, stack 128 B, name at rodata+0x1c3d
+Function 'ip6_output_if' at 0xa7c8, stack 32 B, name at rodata+0x1c3d
+Function 'icmp6_send_response' at 0x8578, stack 56 B, name at rodata+0x1c3d
+Function 'icmp6_send_response_with_addrs_and_netif' at 0x86f8, stack 96 B, name at rodata+0x1c3d
+Function 'icmp6_time_exceeded_with_addrs' at 0x89c8, stack 40 B, name at rodata+0x1c3d
+Function 'icmp6_param_problem' at 0x8b40, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_find_route' at 0x11990, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_input' at 0x9598, stack 72 B, name at rodata+0x1c3d
+Function 'ip6_input_accept' at 0xa690, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_reass' at 0xb780, stack 88 B, name at rodata+0x1c3d
+Function 'nd6_get_destination_mtu' at 0x129c8, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_frag' at 0xce60, stack 96 B, name at rodata+0x1c3d
+Function 'netif_output_ip6_fn_dispatch' at 0x19fa8, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_reass_tmr' at 0xb1b8, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_reass_free_complete_datagram' at 0xb230, stack 128 B, name at rodata+0x1c3d
+Function 'ip6_reass_remove_oldest_datagram' at 0xccf8, stack 0 B, name at rodata+0x1c3d
+Function 'ip6_frag_free_pbuf_custom' at 0xcdd0, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_find_neighbor_cache_entry' at 0xf6c8, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_find_destination_cache_entry' at 0x10a50, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_new_neighbor_cache_entry' at 0xff50, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_send_q' at 0xf7b0, stack 48 B, name at rodata+0x1c3d
+Function 'nd6_send_rs' at 0x10350, stack 72 B, name at rodata+0x1c3d
+Function 'nd6_get_router' at 0x10680, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_new_router' at 0x10798, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_send_na' at 0xfa88, stack 64 B, name at rodata+0x1c3d
+Function 'nd6_free_neighbor_cache_entry' at 0x11088, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_send_ns' at 0x10b38, stack 72 B, name at rodata+0x1c3d
+Function 'nd6_free_q' at 0x11148, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_tmr' at 0x11270, stack 0 B, name at rodata+0x1c3d
+Function 'nd6_select_router' at 0x11b18, stack 0 B, name at rodata+0x1c3d
+Function 'bridgeif_age_tmr' at 0x12be0, stack 0 B, name at rodata+0x1c3d
+Function 'ethernet_input' at 0x12ce0, stack 0 B, name at rodata+0x1c3d
+Function 'rfc7668_output' at 0x12fe0, stack 72 B, name at rodata+0x1c3d
+Function 'lowpan6_compress_headers' at 0x158e8, stack 200 B, name at rodata+0x1c3d
+Function 'rfc7668_input' at 0x13298, stack 0 B, name at rodata+0x1c3d
+Function 'lowpan6_decompress' at 0x16fe0, stack 64 B, name at rodata+0x1c3d
+Function 'free_reass_datagram' at 0x133a0, stack 0 B, name at rodata+0x1c3d
+Function 'lowpan6_output' at 0x133f0, stack 64 B, name at rodata+0x1c3d
+Function 'lowpan6_get_address_mode' at 0x15718, stack 0 B, name at rodata+0x1c3d
+Function 'lowpan6_frag' at 0x139b0, stack 136 B, name at rodata+0x1c3d
+Function 'lowpan6_input' at 0x14858, stack 56 B, name at rodata+0x1c3d
+Function 'lowpan6_if_init' at 0x15688, stack 0 B, name at rodata+0x1c3d
+Function 'lowpan6_set_pan_id' at 0x156d8, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_6lowpan_input' at 0x15700, stack 0 B, name at rodata+0x1c3d
+Function 'tcpip_thread' at 0x19f8, stack 8 B, name at rodata+0x1c3e
+Function '__bpf_trap' at 0x18ce8, stack 0 B, name at rodata+0x1c4b
+Function 'virtwip_sock_bind_addr_to_netif' at 0x18d68, stack 0 B, name at rodata+0x1c56
+Function 'virtwip_sock_netif_to_bind_addr' at 0x18e40, stack 0 B, name at rodata+0x1c76
+Function 'virtwip_sock_addr_on_netif' at 0x18eb8, stack 0 B, name at rodata+0x1c96
+Function 'virtwip_netif_table' at 0x18f78, stack 0 B, name at rodata+0x1cb1
+Function 'virtwip_netif_add_noaddr' at 0x18f90, stack 0 B, name at rodata+0x1cc5
+Function 'virtwip_rx_input' at 0x19058, stack 0 B, name at rodata+0x1cde
+Function 'virtwip_netif_set_default' at 0x19148, stack 0 B, name at rodata+0x1cef
+Function 'virtwip_tcpip_init' at 0x19198, stack 0 B, name at rodata+0x1d09
+Function 'virtwip_netifapi_netif_set_link_up' at 0x191c0, stack 0 B, name at rodata+0x1d1c
+Function 'virtwip_netifapi_netif_set_link_down' at 0x191e8, stack 0 B, name at rodata+0x1d3f
+Function 'virtwip_pbuf_free' at 0x19210, stack 0 B, name at rodata+0x1d64
+Function 'virtwip_pbuf_copy_partial' at 0x19228, stack 0 B, name at rodata+0x1d76
+Function 'virtwip_lowpan6_set_pan_id' at 0x19270, stack 0 B, name at rodata+0x1d90
+Function 'virtwip_lowpan6_if_init' at 0x19290, stack 0 B, name at rodata+0x1dab
+Function 'virtwip_netif_create_ip6_linklocal_address' at 0x192a8, stack 0 B, name at rodata+0x1dc3
+Function 'virtwip_ip6_addr_assign_zone' at 0x192d8, stack 0 B, name at rodata+0x1dee
+Function 'virtwip_netconn_new' at 0x19360, stack 0 B, name at rodata+0x1e0b
+Function 'virtwip_netconn_bind' at 0x193a0, stack 0 B, name at rodata+0x1e1f
+Function 'virtwip_netconn_connect' at 0x193d8, stack 0 B, name at rodata+0x1e34
+Function 'virtwip_netconn_delete' at 0x19410, stack 0 B, name at rodata+0x1e4c
+Function 'virtwip_netconn_getaddr' at 0x19428, stack 8 B, name at rodata+0x1e63
+Function 'virtwip_netconn_recv_prepare' at 0x19498, stack 16 B, name at rodata+0x1e7b
+Function 'virtwip_netconn_recv_finish' at 0x19520, stack 8 B, name at rodata+0x1e98
+Function 'virtwip_netconn_recv_copy' at 0x19578, stack 8 B, name at rodata+0x1eb4
+Function 'virtwip_netconn_recv_abort' at 0x19698, stack 0 B, name at rodata+0x1ece
+Function 'virtwip_netbuf_delete' at 0x196b0, stack 0 B, name at rodata+0x1ee9
+Function 'virtwip_netbuf_next' at 0x196c8, stack 0 B, name at rodata+0x1eff
+Function 'virtwip_sock_send' at 0x196e0, stack 0 B, name at rodata+0x1f13
+0xb0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x108: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x118: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x128: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x168: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x178: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x188: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6b0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x920: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x930: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x940: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x970: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x980: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x990: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x9d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x9e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x9f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd98: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xe40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xe50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xe60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xe98: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xea8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xeb8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xf60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xf70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xf80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15e8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15f8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a00: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1a20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1aa0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1ae8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1b30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1b40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1b50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1c40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1c50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1c60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1c98: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1cb8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1cc8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1cd8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1d58: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1ea8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1ec0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1ed8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1f00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1f10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1f20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1f48: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x1f68: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1f78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1f88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1fb0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1fc0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x27d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x27f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2838: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2870: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2888: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x28a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x28b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x28c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2920: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2930: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2940: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2970: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2990: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x29c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x29d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x29e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2a20: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2a48: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2a58: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2a68: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2aa8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2b18: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2b50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2b60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2b70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2b98: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2bc8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2bf8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2c08: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2c18: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2c40: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2c60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2c70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2c80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2cb8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2cc8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2cd8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2d10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2d20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2d30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2d60: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2da0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2dc0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2e68: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2eb8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2f28: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2f38: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x2f68: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2f78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2f88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x2fb0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3050: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3060: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3070: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x30c0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x30e8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3130: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3140: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3150: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3180: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x31c8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3298: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x32a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x32b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x32e8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3320: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x33a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3410: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3438: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3450: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3530: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3540: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3550: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3590: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x35d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3698: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x36b8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3718: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3740: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3750: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3760: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3788: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x37b0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x37d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x37e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x37f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3830: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3840: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3850: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3878: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3888: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3898: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3928: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3938: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3948: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x39a8: ld_imm64 -> LDDWDInstruction +0x0 ()
+0x39f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3a00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3a10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3b90: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3c00: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3c78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3c88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3c98: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3cc8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3cd8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3ce8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x3d78: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3d90: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3e88: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3eb8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x3f58: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x4078: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4088: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4098: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x40c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x40d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x40e8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x41d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x41e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x41f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4220: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4230: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4240: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x43c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x43d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x43e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4788: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x4840: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x48e8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x4ab0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4ac0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4ad0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4ca0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4cb0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4cc0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4d90: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4da0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4db0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4e38: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4e48: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4e58: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4f10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4f20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4f30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4f80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4f90: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x4fa0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x50b0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x50c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x50d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5158: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5168: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5178: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5258: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5268: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5278: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x52a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x52b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x52c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5350: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5360: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5370: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x54b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x54c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x54d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5690: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x56a0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x56b0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5708: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5718: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5728: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x57c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x57d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x57e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5818: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5828: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5838: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5a18: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5a28: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5a38: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5a90: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5aa0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5ab0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5e40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5e50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5e60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5f10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5f20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x5f30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6110: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6120: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6130: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6278: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6320: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6330: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6340: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6398: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6438: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6458: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x6478: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x64e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x64f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6500: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6570: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x65d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6638: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x66b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x66c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x66d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6710: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6720: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6730: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x67f8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6820: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6868: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6878: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6888: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6ad0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6b30: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6bb0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6bc0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6c20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6c30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6c40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x6ca8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x6ce8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x72a0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x72b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x72c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x75c8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x77c0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x7a18: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x7a40: ld_imm64 -> LDDWDInstruction +0x68 ()
+0x7b00: ld_imm64 -> LDDWDInstruction +0x68 ()
+0x7b28: ld_imm64 -> LDDWDInstruction +0x68 ()
+0x7d50: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x7e70: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8000: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8268: ld_imm64 -> LDDWDInstruction +0x0 ()
+0x8338: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8418: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8428: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8598: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x85b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x85c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x85d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x86b0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x87c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x87d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x87e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x89f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8a00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8a10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8a40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8a50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8a60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x8b40: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x8b80: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9000: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9118: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9760: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9b70: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9e30: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x9f30: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa3a8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa478: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa4a8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa500: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa5a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa608: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa6b8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xa9f8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xaa08: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xaa18: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xab78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xab88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xab98: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xac80: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0xb1b8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xb3a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb3b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb3c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb578: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb588: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb598: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb680: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xb6e8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xb718: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb728: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb738: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb798: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb7a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb7b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb830: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xb8b0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb8c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb8d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xb970: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xb9e0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbbc8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbc40: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbc68: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbd78: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbde0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xbe58: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xbe68: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xbe78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc1a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc1b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc1c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc320: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xc358: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xc788: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc798: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc7a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc850: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc860: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc870: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xc9d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xca00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xca10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xca20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xca90: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xcab0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcac0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcad0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcb50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcb60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcb70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcd08: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xcd20: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xcde0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcdf0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xce00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xce90: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xced8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcee8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xcef8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd010: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd028: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd038: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xd340: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xd700: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xd750: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xd8f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xdb10: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xdba0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xdf48: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe1c8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe2b0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe5e0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe620: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe6f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe780: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe7d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe800: ld_imm64 -> LDDWDInstruction +0x68 ()
+0xe948: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xe9d0: ld_imm64 -> LDDWDInstruction +0x68 ()
+0xea48: ld_imm64 -> LDDWDInstruction +0x68 ()
+0xebb8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xebd0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xeca0: ld_imm64 -> LDDWDInstruction +0x68 ()
+0xeec8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xef80: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf140: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf1e0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf250: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf4a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf4f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf598: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf5f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf668: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf6d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xf7d8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xfa48: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xfaa8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xfab8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xfac8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0xfd60: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xfdb8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xfde8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xfe20: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xff58: ld_imm64 -> LDDWBInstruction +0x0 ()
+0xffa0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10008: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10068: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x100d8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x101a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10268: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10360: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x103c8: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x103d8: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x104e0: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x10560: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x105d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10688: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10698: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x107a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10830: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10848: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x108f8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10948: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x109f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10a58: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10b50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x10b60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x10b78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x10bb0: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x10ef8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10f60: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x10fd0: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x110b0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11160: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11170: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11180: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x111a8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x111d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x111e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x111f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11280: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x112c0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11348: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11388: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x113b8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11400: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11500: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11568: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x115a8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x115f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11638: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x116f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11768: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x118a0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x118d0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11998: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x119d8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11a88: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11ab0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11ac0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11ad0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11b28: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11c10: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11c68: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11cb0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11dd8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11df8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11e08: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11e18: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x11e50: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11f08: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x11f88: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12030: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12040: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12050: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12088: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x120a8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12148: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12190: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x122d8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12310: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12340: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12458: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12548: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x126c0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12710: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12778: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x127c0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12840: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12900: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12a00: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12a60: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12ac8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12af8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12b80: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x12bf0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12c00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12c10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12f60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12f70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x12f80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13000: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13010: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13020: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x130a0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x130b0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x130c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x130f8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13110: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13128: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13308: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13318: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13328: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x135b0: ld_imm64 -> LDDWDInstruction +0x68 ()
+0x135c0: ld_imm64 -> LDDWDInstruction +0x68 ()
+0x136e8: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x139e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x139f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13a00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13a78: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13a88: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13a98: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13ad0: ld_imm64 -> LDDWRInstruction +0x1bf0 ()
+0x13b20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13b30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13b40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13ba8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13bb8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13bc8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13c20: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13d70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13d80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13d90: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x13e08: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x13fd8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x140c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x140d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x140e8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x142e8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x14360: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14370: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14380: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14678: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14688: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14698: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14b30: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x14c10: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x14c48: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14c58: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x14c68: ld_imm64 -> LDDWRInstruction +0x0 ()
+Creating instruction 0x85 with 16, 0, -1
+0x14c90: call -> __bpf_trap (imm 2058)
+0x14e18: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x14ec8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x15050: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x150f0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x15178: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15188: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15198: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x151f8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x15340: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x154e8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x154f8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15508: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15588: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x15618: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x156d8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x15968: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15978: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15988: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x159b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x159c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x159d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a20: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15a80: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15ab0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15ac0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x15ad0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x170c0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x170d0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x170e0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17110: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17120: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17130: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17168: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17178: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x17188: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x171b8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x171c8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x171d8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x18ce8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x18dc8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x18e40: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x18ec0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x18f78: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x18fb0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x18ff8: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19158: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19a30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19a40: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19a50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19b30: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19bb8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19be0: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19c08: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19c28: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19c48: ld_imm64 -> LDDWBInstruction +0x0 ()
+0x19ca0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19cb0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19cc0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19cf0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19d00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19d10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19df0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19e00: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19e10: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19f50: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19f60: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x19f70: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a030: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a040: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a050: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a0f8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a108: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a118: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a188: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a198: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a1a8: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a240: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a250: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a260: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a480: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a490: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a4a0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a4f0: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a500: ld_imm64 -> LDDWRInstruction +0x0 ()
+0x1a510: ld_imm64 -> LDDWRInstruction +0x0 ()
+Data relocation: *(.data + 0) = &(.rodata + 7152)
+Data relocation: *(.data + 8) = &(.rodata + 7154)
+Data relocation: *(.data + 16) = &(.rodata + 7156)
+Data relocation: *(.data + 24) = &(.rodata + 7158)
+Data relocation: *(.data + 32) = &(.rodata + 7160)
+Data relocation: *(.data + 40) = &(.rodata + 7162)
+Data relocation: *(.data + 48) = &(.rodata + 7164)
+Data relocation: *(.data + 56) = &(.rodata + 7166)
+Data relocation: *(.data + 64) = &(.rodata + 7168)
+Data relocation: *(.data + 72) = &(.rodata + 7170)
+Data relocation: *(.data + 80) = &(.rodata + 7172)
+Data relocation: *(.data + 88) = &(.bss + 6284)
+Data relocation: *(.data + 96) = &(.bss + 6304)
+Padded '.data' with 3 B
+Padded '.rodata' with 11 B
+Grew .bss from 8302 to 8304 B
+cd /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/pkg-build/virtwip && { xxd -i lwip.bin | sed \
+	-e 's/^unsigned char /const unsigned char __attribute__((aligned(16))) /' \
+	-e 's/^unsigned int /const unsigned int /'; \
+	sizes=$(/home/leo/projects/virtwip/RIOT/build/pkg/femto-container/tools/gen_embpf.py mem-size lwip.bin) && set -- $sizes && \
+	printf '#define VIRTWIP_VM_MEM_SIZE (%uU) /* .data %u + .bss %u */\n' "$1" "$2" "$3"; \
+	} > /home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/virtwip_image/virtwip_image.h
+"make" -C /home/leo/projects/virtwip/RIOT/boards
+"make" -C /home/leo/projects/virtwip/RIOT/boards/nrf52840dk
+"make" -C /home/leo/projects/virtwip/RIOT/core
+"make" -C /home/leo/projects/virtwip/RIOT/core/lib
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52
+"make" -C /home/leo/projects/virtwip/RIOT/drivers
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/femto-container/contrib
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/nrf52xxxdk
+"make" -C /home/leo/projects/virtwip/RIOT/boards/common/init
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/netdev
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/cortexm_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/periph
+"make" -C /home/leo/projects/virtwip/RIOT/drivers/periph_common
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf52/vectors
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common
+"make" -C /home/leo/projects/virtwip/RIOT/cpu/nrf5x_common/periph
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib/netdev
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib/sock
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/contrib/sock/udp
+"make" -C /home/leo/projects/virtwip/RIOT/pkg/virtwip/init_devs
+"make" -C /home/leo/projects/virtwip/RIOT/sys
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init
+"make" -C /home/leo/projects/virtwip/RIOT/sys/div
+"make" -C /home/leo/projects/virtwip/RIOT/sys/auto_init/usb
+"make" -C /home/leo/projects/virtwip/RIOT/sys/event
+"make" -C /home/leo/projects/virtwip/RIOT/sys/fmt
+"make" -C /home/leo/projects/virtwip/RIOT/sys/frac
+"make" -C /home/leo/projects/virtwip/RIOT/sys/iolist
+"make" -C /home/leo/projects/virtwip/RIOT/sys/isrpipe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/libc
+"make" -C /home/leo/projects/virtwip/RIOT/sys/luid
+"make" -C /home/leo/projects/virtwip/RIOT/sys/malloc_thread_safe
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/link_layer/eui_provider
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netif
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/netutils
+"make" -C /home/leo/projects/virtwip/RIOT/sys/net/network_layer/ipv6/addr
+"make" -C /home/leo/projects/virtwip/RIOT/sys/newlib_syscalls_default
+"make" -C /home/leo/projects/virtwip/RIOT/sys/preprocessor
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ps
+"make" -C /home/leo/projects/virtwip/RIOT/sys/random
+"make" -C /home/leo/projects/virtwip/RIOT/sys/sema
+"make" -C /home/leo/projects/virtwip/RIOT/sys/sema_inv
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell
+"make" -C /home/leo/projects/virtwip/RIOT/sys/shell/cmds
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio
+"make" -C /home/leo/projects/virtwip/RIOT/sys/stdio_uart
+"make" -C /home/leo/projects/virtwip/RIOT/sys/test_utils/benchmark_udp
+"make" -C /home/leo/projects/virtwip/RIOT/sys/tsrb
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus
+"make" -C /home/leo/projects/virtwip/RIOT/sys/usb/usbus/cdc/ecm
+"make" -C /home/leo/projects/virtwip/RIOT/sys/ztimer
+   text	   data	    bss	    dec	    hex	filename
+ 163640	    228	  35348	 199216	  30a30	/home/leo/projects/virtwip/udp-bench-riot/app/bin/nrf52840dk-virtwip-usb-memory/udp-bench-riot.elf
+make: Leaving directory '/home/leo/projects/virtwip/udp-bench-riot/app'

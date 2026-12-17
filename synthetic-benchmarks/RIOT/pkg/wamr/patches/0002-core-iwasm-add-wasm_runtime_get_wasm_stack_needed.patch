@@ -1,0 +1,93 @@
+From d83809bb14c5492495fd47cb17772987a09faf00 Mon Sep 17 00:00:00 2001
+From: Anonymous Author(s) <anonymous@example.org>
+Date: Sat, 28 Nov 2026 13:06:31 +0100
+Subject: [PATCH] core/iwasm: add wasm_runtime_get_wasm_stack_needed()
+
+With memory profiling (WAMR_BUILD_MEMORY_PROFILING), record the smallest wasm stack size the frame allocations would have passed the overflow check with, and return it. The check reserves twice the frame size, so max_wasm_stack_used is not enough to size the stack.
+---
+ core/iwasm/common/wasm_exec_env.h       | 13 +++++++++++++
+ core/iwasm/common/wasm_runtime_common.c | 11 +++++++++++
+ core/iwasm/include/wasm_export.h        | 14 ++++++++++++++
+ 3 files changed, 38 insertions(+)
+
+diff --git a/core/iwasm/common/wasm_exec_env.h b/core/iwasm/common/wasm_exec_env.h
+index 53d2487..7a092dc 100644
+--- a/core/iwasm/common/wasm_exec_env.h
++++ b/core/iwasm/common/wasm_exec_env.h
+@@ -151,6 +151,9 @@ typedef struct WASMExecEnv {
+ 
+ #if WASM_ENABLE_MEMORY_PROFILING != 0
+     uint32 max_wasm_stack_used;
++    /* The smallest wasm_stack_size the frame allocations so far would
++       have passed the overflow check with */
++    uint32 max_wasm_stack_needed;
+ #endif
+ 
+     /* The WASM stack size */
+@@ -217,6 +220,16 @@ wasm_exec_env_alloc_wasm_frame(WASMExecEnv *exec_env, unsigned size)
+        the outs area contains const cells, its size may be larger than current
+        frame size, we should check again before putting the function arguments
+        into the outs area. */
++#if WASM_ENABLE_MEMORY_PROFILING != 0
++    {
++        /* The check below reserves twice the frame size, so the stack
++           needed is more than the top reached */
++        uint32 wasm_stack_needed =
++            (uint32)(addr - exec_env->wasm_stack.bottom) + size * 2;
++        if (wasm_stack_needed > exec_env->max_wasm_stack_needed)
++            exec_env->max_wasm_stack_needed = wasm_stack_needed;
++    }
++#endif
+     if (size * 2
+         > (uint32)(uintptr_t)(exec_env->wasm_stack.top_boundary - addr)) {
+         /* WASM stack overflow. */
+diff --git a/core/iwasm/common/wasm_runtime_common.c b/core/iwasm/common/wasm_runtime_common.c
+index 8ed14ec..e5ad8e7 100644
+--- a/core/iwasm/common/wasm_runtime_common.c
++++ b/core/iwasm/common/wasm_runtime_common.c
+@@ -1821,6 +1821,17 @@ wasm_runtime_dump_exec_env_mem_consumption(const WASMExecEnv *exec_env)
+     os_printf("    stack size: %u\n", exec_env->wasm_stack_size);
+ }
+ 
++uint32_t
++wasm_runtime_get_wasm_stack_needed(WASMExecEnv *exec_env)
++{
++#if WASM_ENABLE_MEMORY_PROFILING != 0
++    return exec_env->max_wasm_stack_needed;
++#else
++    (void)exec_env;
++    return 0;
++#endif
++}
++
+ uint32
+ gc_get_heap_highmark_size(void *heap);
+ 
+diff --git a/core/iwasm/include/wasm_export.h b/core/iwasm/include/wasm_export.h
+index 569c4de..7cc1812 100644
+--- a/core/iwasm/include/wasm_export.h
++++ b/core/iwasm/include/wasm_export.h
+@@ -1651,6 +1651,20 @@ wasm_runtime_get_user_data(wasm_exec_env_t exec_env);
+ WASM_RUNTIME_API_EXTERN void
+ wasm_runtime_dump_mem_consumption(wasm_exec_env_t exec_env);
+ 
++/**
++ * Get the smallest wasm (interpreter operand and frame) stack size, in bytes,
++ * the execution environment would have run with so far: the frame
++ * allocations reserve twice the frame size, so this is more than the most
++ * stack used that wasm_runtime_dump_mem_consumption() prints
++ *
++ * @param exec_env the execution environment
++ *
++ * @return the stack size needed, 0 if WAMR was built without
++ *         WAMR_BUILD_MEMORY_PROFILING
++ */
++WASM_RUNTIME_API_EXTERN uint32_t
++wasm_runtime_get_wasm_stack_needed(wasm_exec_env_t exec_env);
++
+ /**
+  * Dump runtime performance profiler data of each function
+  *
+-- 
+2.53.0
+

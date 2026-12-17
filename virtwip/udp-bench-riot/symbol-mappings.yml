@@ -1,0 +1,54 @@
+mappings:
+  default:
+    - category: Virtwip-Image
+      prefixes:
+        - [app, bin, "*-virtwip-*"]
+
+    # the VM's .data + .bss (lwIP globals and heap), see pkg/virtwip/contrib/vm.c;
+    # before Virtwip-Glue: the first matching rule wins
+    - category: Virtwip-Memory
+      prefixes:
+        - [pkg, virtwip, contrib, _vm_mem]
+
+    - category: Virtwip-Glue
+      prefixes:
+        - [pkg, virtwip]
+
+    - category: Virtwip-VM
+      prefixes:
+        - [pkg, femto-container]
+
+    - category: LwIP
+      prefixes:
+        - [pkg, lwip]
+
+    - category: gnrc
+      prefixes:
+        - [sys, net, gnrc]
+
+    - category: kernel
+      prefixes:
+        - [newlib]
+        - [core]
+        - [sys]
+        - [cpu]
+        - [drivers]
+        - [boards]
+        - [app, startup.main]
+        - [pkg, mpaland-printf]
+        - [unspecified, metric_logging*]
+        - [unspecified, log_*]
+        # native
+        - [app, main.str*]
+        - [app, eh_frame]
+        - [unspecified, eh_frame_hdr]
+        - [app, main.str1.1]
+
+    - category: fill
+      prefixes:
+        - [fill]
+
+    - category: Unspecified
+      prefixes:
+        - [unspecified, comment]
+        - [unspecified, eh_frame]

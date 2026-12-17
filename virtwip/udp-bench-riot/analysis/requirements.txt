@@ -1,0 +1,6 @@
+polars
+seaborn
+matplotlib
+pyyaml
+scipy
+jupyter

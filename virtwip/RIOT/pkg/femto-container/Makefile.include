@@ -1,0 +1,12 @@
+INCLUDES += -I$(RIOTPKG)/femto-container/include
+INCLUDES += -I$(RIOTPKG)/femto-container/include_vm
+INCLUDES += -I$(PKGDIRBASE)/femto-container/include
+DIRS += $(RIOTPKG)/femto-container/contrib
+CFLAGS += -DFEMTO_CONTAINER_EXTERNAL_CALLS=1
+
+# Interpreter counters (f12r_flow_t::stats); the user implements the clock
+# f12r_stats_clock() (e.g. virtwip_profile)
+PSEUDOMODULES += femto-container_stats
+ifneq (,$(filter femto-container_stats,$(USEMODULE)))
+  CFLAGS += -DFEMTO_CONTAINER_STATS=1
+endif
